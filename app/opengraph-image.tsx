@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Nulll Club, social sport club à Aix-en-Provence";
+export const alt = "Nulll Club, run club à Aix-en-Provence";
 export const size = {
   width: 1200,
   height: 630
@@ -48,7 +48,7 @@ export default async function OpenGraphImage() {
 
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             <div style={{ display: "flex", fontSize: "84px", fontWeight: 800, lineHeight: 0.95, textTransform: "uppercase", letterSpacing: "-0.02em" }}>
-              Social sport club.
+              Run club.
             </div>
             <div style={{ display: "flex", fontSize: "34px", color: "#FFB200", fontWeight: 700 }}>
               On vient pour courir. On revient pour les gens.
@@ -70,7 +70,7 @@ export default async function OpenGraphImage() {
             textTransform: "uppercase"
           }}
         >
-          <span>Un samedi sur deux · 9h30</span>
+          <span>Un jeudi sur deux · 18h45</span>
           <span>Ouvert à tous · Gratuit</span>
         </div>
       </div>

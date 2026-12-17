@@ -40,7 +40,7 @@ export default async function ActuPage({ params }: PageProps) {
             <span className="st st-blue">Ce qui bouge</span>
             <span className="st st-yellow st-xl">au club !!!</span>
           </h1>
-          <p>Les nouvelles du club : les sorties, les annonces, la vie du samedi.</p>
+          <p>Les nouvelles du club : les sorties, les annonces, la vie du club.</p>
         </header>
 
         <section className="hx-news !pt-4" aria-label="Toutes les actus">

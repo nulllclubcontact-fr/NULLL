@@ -234,7 +234,7 @@ function Resultat({ runsHref }: { runsHref: string }) {
         <span className="st st-yellow roulette-chute-titre">Ahah, on rigole.</span>
         <span className="st st-pink roulette-chute-titre">Tout est offert !</span>
       </p>
-      <p className="roulette-note">On se voit SAMEDI pour le run !!</p>
+      <p className="roulette-note">On se voit JEUDI pour le run !!</p>
       <Link className="roulette-pilule" href={runsHref}>
         <span>Choisir ma sortie</span>
         <FlecheDroite />

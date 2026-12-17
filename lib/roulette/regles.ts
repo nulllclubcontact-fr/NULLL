@@ -1,7 +1,7 @@
 /**
  * Roulette de l'accueil : une blague. La roue est presque entierement
  * Red Bull et Bee Zen, la case « rien » ne fait qu'un dixieme... et c'est
- * toujours elle qui sort. Puis la chute : tout est offert samedi.
+ * toujours elle qui sort. Puis la chute : tout est offert jeudi.
  * Aucun tirage, aucun lot a suivre : rien n'est enregistre.
  */
 

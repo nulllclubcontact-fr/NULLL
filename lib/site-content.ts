@@ -188,7 +188,7 @@ export function getSiteCopy(locale: Locale) {
   return {
       locale,
       siteName: "Nulll Club",
-      brandLine: "Social sport club à Aix-en-Provence",
+      brandLine: "Run club à Aix-en-Provence",
       city: "Aix-en-Provence",
       contact: {
         instagram: "https://www.instagram.com/nulll.club",
@@ -214,7 +214,7 @@ export function getSiteCopy(locale: Locale) {
         home: {
           title: "Nulll Club | Run club gratuit à Aix-en-Provence",
           description:
-            "Le social sport club d’Aix-en-Provence : une sortie gratuite un samedi sur deux, rendez-vous à 9h30, à une allure qui permet de discuter."
+            "Le run club gratuit d’Aix-en-Provence : 5 km un jeudi sur deux, rendez-vous à 18h45, départ à 19h, à une allure qui permet de discuter."
         },
         runs: {
           title: "Sorties à Aix-en-Provence | Nulll Club",
@@ -224,17 +224,17 @@ export function getSiteCopy(locale: Locale) {
         community: {
           title: "Le club et son histoire | Nulll Club",
           description:
-            "Nulll Club, le club du samedi à Aix-en-Provence. On court pour se rencontrer. Découvre le club et les prochaines sorties gratuites."
+            "Nulll Club, le run club du jeudi soir à Aix-en-Provence. On court pour se rencontrer. Découvre le club et les prochaines sorties gratuites."
         },
         merch: {
           title: "Les pièces du club | Nulll Club",
           description:
-            "Les pièces Nulll Club arrivent. En attendant, les sorties du samedi sont déjà là."
+            "Les pièces Nulll Club arrivent. En attendant, les sorties du jeudi soir sont déjà là."
         },
         about: {
           title: "À propos du club de running | Nulll Club",
           description:
-            "Comprends la vision de Nulll Club, social sport club à Aix-en-Provence centré sur la communauté, la régularité et le plaisir de courir ensemble."
+            "Comprends la vision de Nulll Club, run club à Aix-en-Provence centré sur la communauté, la régularité et le plaisir de courir ensemble."
         },
         guides: {
           title: "Guides d’Aix-en-Provence : courir, sortir | Nulll Club",
@@ -244,7 +244,7 @@ export function getSiteCopy(locale: Locale) {
         partners: {
           title: "Devenir partenaire de Nulll Club | Run club à Aix-en-Provence",
           description:
-            "Marque ou commerce d’Aix : associe-toi au run club gratuit du samedi. Ravito, jeu concours, sortie chez toi : parlons-en."
+            "Marque ou commerce d’Aix : associe-toi au run club gratuit du jeudi soir. Ravito, jeu concours, sortie chez toi : parlons-en."
         },
         contact: {
           title: "Contacter Nulll Club",
@@ -259,19 +259,19 @@ export function getSiteCopy(locale: Locale) {
         news: {
           title: "Actu du club | Nulll Club",
           description:
-            "Les nouvelles de Nulll Club, le social run club d’Aix-en-Provence : sorties du samedi, annonces et vie du club."
+            "Les nouvelles de Nulll Club, le run club d’Aix-en-Provence : sorties du jeudi soir, annonces et vie du club."
         }
       },
       home: {
         hero: {
           title: "Le run club social qui fait vraiment bouger Aix-en-Provence.",
           intro:
-            "Nulll Club organise des runs accessibles à Aix-en-Provence pour courir, rencontrer du monde et revenir un samedi sur deux avec une vraie raison de sortir.",
+            "Nulll Club organise des runs accessibles à Aix-en-Provence pour courir, rencontrer du monde et revenir un jeudi sur deux avec une vraie raison de sortir.",
           primaryCta: "Voir les prochains runs",
           secondaryCta: "Découvrir la communauté",
           stats: [
             { label: "Ville", value: "Aix-en-Provence" },
-            { label: "Format", value: "Run social, un samedi sur deux" },
+            { label: "Format", value: "Run de 5 km, un jeudi sur deux" },
             { label: "Allure", value: "Conversation et débutants bienvenus" }
           ]
         },
@@ -343,11 +343,11 @@ export function getSiteCopy(locale: Locale) {
           },
           {
             q: "Où et à quelle heure ?",
-            a: "Au parking du chemin de la Cible, près du lycée Émile Zola, à Aix-en-Provence. Rendez-vous à 9h30, départ à 10h. Vérifie toujours la sortie choisie : une date peut annoncer un autre lieu."
+            a: "À Aix-en-Provence, un jeudi sur deux. Rendez-vous à 18h45, départ à 19h. Le tracé change à chaque sortie : le point de départ est annoncé avec chaque date."
           },
           {
             q: "Combien de kilomètres ?",
-            a: "5 à 6 km, à une allure qui permet de discuter. Personne n’est laissé derrière."
+            a: "5 km, à une allure qui permet de discuter. Personne n’est laissé derrière."
           },
           {
             q: "Je peux venir seul ?",
@@ -360,7 +360,7 @@ export function getSiteCopy(locale: Locale) {
         ]
       },
       communityPage: {
-        title: "Le social sport club d’Aix-en-Provence",
+        title: "Le run club d’Aix-en-Provence",
         // Deux temps : la coupure doit tomber au point, pas au milieu.
         punchlineLines: ["On a passé un an à regarder.", "Maintenant on avance."],
         intro:
@@ -390,7 +390,7 @@ export function getSiteCopy(locale: Locale) {
           {
             highlight: 4,
             word: "Légèreté",
-            text: "Ni chrono, ni classement, ni dossard. On garde le plaisir de se retrouver samedi."
+            text: "Ni chrono, ni classement, ni dossard. On garde le plaisir de se retrouver le jeudi soir."
           }
         ],
 
@@ -425,7 +425,7 @@ export function getSiteCopy(locale: Locale) {
           {
             date: "Ensuite",
             label: "Pas que la course",
-            text: "On est un social sport club, pas seulement un club de course. D’autres formats seront annoncés quand ils seront prêts.",
+            text: "On est un run club, mais pas seulement : d’autres formats seront annoncés quand ils seront prêts.",
             status: "aVenir" as const
           }
         ],
@@ -444,7 +444,7 @@ export function getSiteCopy(locale: Locale) {
         editorialTitle: "Rejoindre un club de sport à Aix-en-Provence",
         editorial: [
           {
-            heading: "Un social sport club, pas un club de running",
+            heading: "Un run club pour se rencontrer",
             body: "On commence par la course à pied. Une façon simple de se retrouver, de bouger et de discuter."
           },
           {
@@ -473,7 +473,7 @@ export function getSiteCopy(locale: Locale) {
           },
           {
             q: "Quel niveau faut-il avoir ?",
-            a: "Aucun niveau minimum. La sortie fait 5 à 6 kilomètres à allure conversation, c’est-à-dire une allure où l’on peut encore discuter en courant. Personne n’est laissé derrière."
+            a: "Aucun niveau minimum. La sortie fait 5 kilomètres à allure conversation, c’est-à-dire une allure où l’on peut encore discuter en courant. Personne n’est laissé derrière."
           },
           {
             q: "Pourquoi « NULLL » avec trois L ?",
@@ -529,7 +529,7 @@ export function getSiteCopy(locale: Locale) {
           {
             title: "Strava",
             value: "Nulll Club",
-            text: "Rejoins le club sur Strava : l’événement du samedi, les rappels et les sorties de la bande.",
+            text: "Rejoins le club sur Strava : l’événement du jeudi, les rappels et les sorties de la bande.",
             href: "https://www.strava.com/clubs/nulllclub"
           },
           {
@@ -541,7 +541,7 @@ export function getSiteCopy(locale: Locale) {
           {
             title: "Téléphone",
             value: "06 26 75 52 73",
-            text: "Pour une question rapide avant de venir, ou le samedi matin si tu nous cherches.",
+            text: "Pour une question rapide avant de venir, ou le jeudi soir si tu nous cherches.",
             href: "tel:+33626755273"
           },
           {
@@ -574,15 +574,15 @@ export function getSiteCopy(locale: Locale) {
           slug: "run-club-aix-en-provence",
           title: "Run club à Aix-en-Provence | Nulll Club",
           description:
-            "Courir en groupe le samedi à Aix-en-Provence avec Nulll Club. Retrouve les prochaines dates et les informations pratiques pour venir.",
-          h1: "Run club à Aix-en-Provence : courir en groupe le samedi",
+            "Courir en groupe le jeudi soir à Aix-en-Provence avec Nulll Club : 5 km, un jeudi sur deux, gratuit. Retrouve les prochaines dates et les infos pratiques.",
+          h1: "Run club à Aix-en-Provence : courir en groupe le jeudi soir",
           intro:
-            "Nulll Club propose des sorties gratuites le samedi à Aix-en-Provence. On court à une allure qui permet de discuter. Choisis une date pour retrouver l’heure, la distance et le point de départ.",
+            "Nulll Club propose des sorties gratuites de 5 km, un jeudi sur deux, à Aix-en-Provence. On court à une allure qui permet de discuter. Choisis une date pour retrouver l’heure, la distance et le point de départ.",
           sections: [
             {
               title: "Le rendez-vous en pratique",
               body: [
-                "Le rendez-vous habituel est à 9h30, pour un départ à 10h, au parking du chemin de la Cible, près du lycée Émile Zola. Vérifie les informations de la sortie choisie avant de venir.",
+                "Le rendez-vous est à 18h45, pour un départ à 19h. Le tracé change à chaque sortie : le point de départ est annoncé avec chaque date sur la page Sorties.",
                 "On court à une allure qui permet de discuter. Il n’y a rien à payer : un compte gratuit et l’inscription à la sortie suffisent. Si tu hésites sur le format, écris-nous avant de venir.",
                 "Viens en tenue de sport avec de quoi boire. Après la course, on prend un moment ensemble : c’est souvent là que le club se joue vraiment."
               ]
@@ -591,7 +591,7 @@ export function getSiteCopy(locale: Locale) {
               title: "Pour qui : débutants, reprise, coureurs réguliers",
               body: [
                 "Tu reprends la course, tu viens d’arriver à Aix ou tu cherches simplement des gens avec qui courir ? Tu peux découvrir le format sur la page Sorties.",
-                "Si tu reprends après une pause, si tu viens d’arriver à Aix, si tu cherches un club de sport pour rencontrer du monde autrement qu’en salle : le format est fait pour ça. Si tu cours déjà régulièrement, l’allure conversation reste utile comme sortie longue facile en fin de semaine."
+                "Si tu reprends après une pause, si tu viens d’arriver à Aix, si tu cherches un club de sport pour rencontrer du monde autrement qu’en salle : le format est fait pour ça. Si tu cours déjà régulièrement, l’allure conversation reste utile comme sortie facile en milieu de semaine."
               ]
             },
             {
@@ -639,14 +639,14 @@ export function getSiteCopy(locale: Locale) {
               body: [
                 "Le lac du Réaltor propose une boucle plate d’une dizaine de kilomètres, très roulante, idéale pour tenir une allure régulière sans dénivelé.",
                 "Le plateau de Bibemus et le barrage de Bimont demandent plus d’engagement, avec du dénivelé et des chemins caillouteux. Les sentiers au pied de la Sainte-Victoire sont magnifiques mais exigeants : mieux vaut y aller accompagné et bien chaussé.",
-                "En été, la chaleur impose de partir tôt. C’est aussi pour ça que les sorties collectives du samedi matin fonctionnent bien à Aix : le matin, il fait encore bon."
+                "En été, la chaleur impose de choisir son créneau : tôt le matin ou en soirée. C’est aussi pour ça que les sorties collectives du jeudi soir fonctionnent bien à Aix : à 19h, la ville commence à respirer."
               ]
             },
             {
               title: "Courir accompagné change tout",
               body: [
                 "Un rendez-vous dans la semaine, des gens à retrouver : c’est souvent ce qui fait tenir l’habitude.",
-                "Pour courir en groupe le samedi, retrouve les prochaines sorties de Nulll Club."
+                "Pour courir en groupe le jeudi soir, retrouve les prochaines sorties de Nulll Club."
               ]
             },
             {
@@ -663,16 +663,16 @@ export function getSiteCopy(locale: Locale) {
           slug: "evenements-running-aix",
           title: "Les rendez-vous du club à Aix | Nulll Club",
           description:
-            "L’agenda des sorties running à Aix-en-Provence : rendez-vous du samedi 9h30, un samedi sur deux, événements du club et rencontres après la course.",
+            "L’agenda des sorties running à Aix-en-Provence : rendez-vous du jeudi 18h45, un jeudi sur deux, événements du club et rencontres après la course.",
           h1: "Événements running à Aix-en-Provence",
           intro:
             "À Aix-en-Provence, l’essentiel de la vie running ne se joue pas sur les courses officielles mais sur les rendez-vous réguliers, gratuits et ouverts. Voici comment se repérer.",
           sections: [
             {
-              title: "Le rendez-vous du samedi",
+              title: "Le rendez-vous du jeudi soir",
               body: [
                 "Les dates et les informations pratiques sont annoncées sur la page Sorties.",
-                "Chaque sortie est annoncée avec sa date, son horaire, sa distance et son point de départ. C’est volontairement le même créneau, un samedi sur deux : on retient plus facilement un rendez-vous fixe qu’un calendrier qui change."
+                "Chaque sortie est annoncée avec sa date, son horaire, sa distance et son point de départ. C’est volontairement le même créneau, un jeudi sur deux à 18h45 : on retient plus facilement un rendez-vous fixe qu’un calendrier qui change. Seul le tracé bouge."
               ]
             },
             {

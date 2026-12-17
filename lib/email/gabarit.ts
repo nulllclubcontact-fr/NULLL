@@ -102,7 +102,7 @@ export function rendreEmail({
     ${blocPied}
 
     <tr><td style="background:${BRUN};padding:18px 32px;font-family:${TEXTE};font-size:12px;line-height:1.7;color:${CREME}">
-      Un samedi sur deux, rendez-vous 9h30, départ 10h, parking du chemin de la Cible, près du lycée Émile Zola.<br>
+      Un jeudi sur deux, rendez-vous 18h45, départ 19h, à Aix-en-Provence. Lieu annoncé avec chaque date.<br>
       <a href="https://nulll.club" style="color:${JAUNE};text-decoration:none">nulll.club</a>
     </td></tr>
 

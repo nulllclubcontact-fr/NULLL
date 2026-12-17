@@ -20,7 +20,7 @@ export function buildWebSiteSchema(locale: Locale) {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     name: "Nulll Club",
-    alternateName: ["NULLL.CLUB", "NULLL", "Nulll Club Aix-en-Provence"],
+    alternateName: ["NULLL", "Nulll Club Aix-en-Provence"],
     url: `${SITE_URL}${getRoute(locale, "home")}`,
     inLanguage: "fr-FR",
     publisher: { "@id": ORG_ID },
@@ -129,33 +129,27 @@ export function buildOrganizationSchema(locale: Locale) {
     "@type": "SportsClub",
     "@id": ORG_ID,
     name: "Nulll Club",
-    alternateName: ["NULLL.CLUB", "NULLL", "Nulll Run Club Aix-en-Provence"],
+    alternateName: ["NULLL", "Nulll Run Club Aix-en-Provence"],
+    slogan: "Soyons nous, soyons NULLL",
     description:
-      "Social sport club d’Aix-en-Provence : une sortie running gratuite un samedi sur deux à 9h30, ouverte à tous les niveaux, à une allure qui permet de discuter.",
+      "Run club gratuit d’Aix-en-Provence : une sortie de 5 km un jeudi sur deux, rendez-vous à 18h45, départ à 19h, ouverte à tous les niveaux, à une allure qui permet de discuter. Soyons nous, soyons NULLL.",
     url: `${SITE_URL}${getRoute(locale, "home")}`,
     logo: `${SITE_URL}/assets/brand/icone-n-rose.png`,
     image: `${SITE_URL}/assets/photos/hero-nulll-aix-v2.webp`,
     email: "contact@nulll.club",
     telephone: "+33626755273",
     sport: "Course à pied",
+    // Pas de rue ni de coordonnees : le lieu de depart change a chaque
+    // sortie. Seule la ville est fixe.
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Parking du chemin de la Cible, près du lycée Émile Zola",
       postalCode: "13090",
       addressLocality: "Aix-en-Provence",
       addressRegion: "Provence-Alpes-Côte d'Azur",
       addressCountry: "FR"
     },
-    // Parking public du chemin de la Cible, a cote du lycee Emile Zola,
-    // releve sur OpenStreetMap (way 248421512). Les anciennes coordonnees
-    // tombaient a plus de 2 km, sur l'ancien depart.
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 43.5096,
-      longitude: 5.4611
-    },
-    // Pas d'openingHoursSpecification : la sortie a lieu un samedi sur deux,
-    // et des horaires d'ouverture annonceraient tous les samedis. Les dates
+    // Pas d'openingHoursSpecification : la sortie a lieu un jeudi sur deux,
+    // et des horaires d'ouverture annonceraient tous les jeudis. Les dates
     // reelles sont publiees en Event sur les pages des sorties.
     isAccessibleForFree: true,
     publicAccess: true,

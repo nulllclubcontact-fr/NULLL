@@ -101,7 +101,7 @@
 .home-journey .hx-hero-copy{display:flex;flex-direction:column;align-items:center;max-width:min(980px,100%)}
 .home-journey .hx-hero-kicker{--r:-1.5deg;position:relative;z-index:2;margin-bottom:-.2em;font-size:clamp(17px,1.7vw,24px)}
 .home-journey .hx-hero-title{display:flex;flex-direction:column;align-items:center}
-.home-journey .hx-hero-title .st-pink{--r:-2deg;font-size:clamp(50px,7.4vw,128px);line-height:1;padding:.06em .2em .02em}
+.home-journey .hx-hero-title .st-pink{--r:-2deg;font-size:clamp(50px,7.4vw,128px);line-height:1;padding:.06em .2em .02em;white-space:nowrap;max-width:none}
 .home-journey .hx-hero-support{margin:28px 0 0;max-width:30ch;font-size:clamp(19px,1.8vw,26px);line-height:1.35;font-weight:700;color:var(--hx-white)}
 .home-journey .hx-hero-cta{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:clamp(28px,4.5vh,44px)}
 .home-journey .hx-note{}
@@ -173,7 +173,7 @@
 .home-journey .hx-news-photo img{object-fit:cover;transition:scale .5s ease}
 .home-journey .hx-news-card:hover .hx-news-photo img{scale:1.05}
 .home-journey .hx-news-date{position:absolute;top:14px;left:14px;--r:-2deg;font-size:17px}
-.home-journey .hx-news-title{--r:-1deg;margin:-2.2em 10px 0 14px;position:relative;font-size:clamp(24px,2.2vw,34px);line-height:1.04}
+.home-journey .hx-news-title{--r:-1deg;margin:-1.1em 10px 0 14px;position:relative;font-size:clamp(24px,2.2vw,34px);line-height:1.04}
 .home-journey .hx-news-list>li:nth-child(even) .hx-news-title{--r:1deg}
 .home-journey .hx-news-text{margin:18px 4px 0;font-size:16px;line-height:1.55;color:rgba(255,255,255,.82)}
 
@@ -243,6 +243,7 @@
   .home-journey .hx-hero{min-height:min(100svh,880px);padding:calc(var(--h-haut) + 40px) 16px 64px}
   .home-journey .hx-hero-image{object-position:center 30%}
   .home-journey .hx-hero-title .st{font-size:clamp(50px,15.5vw,96px)}
+  .home-journey .hx-hero-title .st-pink{font-size:clamp(30px,10.5vw,96px)}
   .home-journey .hx-hero-support{font-size:19px;margin-top:22px}
   .home-journey .hx-bands{margin-top:-16px}
   .home-journey .hx-band-pink{flex-wrap:wrap;width:106%;margin-left:-3%;padding:6px 3%}

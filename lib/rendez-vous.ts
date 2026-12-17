@@ -1,15 +1,22 @@
 /**
- * Le point de depart habituel du club. Une seule source : il etait ecrit a
- * la main dans une douzaine d'endroits, et faux dans tous.
- * Une sortie precise peut en annoncer un autre, lu en base.
+ * Le rendez-vous du club. Une seule source pour les bandeaux d'infos
+ * pratiques (accueil, Sorties, pied de page).
+ */
+export const RENDEZ_VOUS = {
+  rythme: "Un jeudi sur deux",
+  jour: "Jeudi",
+  heureRdv: "18h45",
+  heureDepart: "19h",
+  distance: "5 km"
+} as const;
+
+/**
+ * Pas de point de depart fixe : le trace change a chaque sortie, et le lieu
+ * est annonce avec chaque date (lu en base pour une sortie publiee).
  */
 export const DEPART = {
-  nom: "Parking du chemin de la Cible",
-  repere: "près du lycée Émile Zola",
-  adresse: "Parking du chemin de la Cible, près du lycée Émile Zola, Aix-en-Provence",
-  /** Parking public releve sur OpenStreetMap (way 248421512). */
-  latitude: 43.5096,
-  longitude: 5.4611
+  nom: "Lieu annoncé avec chaque date",
+  adresse: "Aix-en-Provence"
 } as const;
 
 /**

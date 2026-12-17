@@ -1,6 +1,5 @@
 import { listActus } from "../../lib/actus";
 import { GUIDES } from "../../lib/guides";
-import { DEPART } from "../../lib/rendez-vous";
 
 const SITE = "https://nulll.club";
 
@@ -12,9 +11,10 @@ export function GET() {
   const lignes = [
     "# Nulll Club",
     "",
-    "> Nulll Club est un run club associatif et gratuit à Aix-en-Provence (Bouches-du-Rhône, France). Un samedi sur deux, le club organise un social run ouvert à tous les niveaux : rendez-vous à 9h30, départ à 10h, 5 à 6 km à allure conversation, puis un moment ensemble après la course.",
+    "> Nulll Club est un run club associatif et gratuit à Aix-en-Provence (Bouches-du-Rhône, France). Un jeudi sur deux, le club organise un run ouvert à tous les niveaux : rendez-vous à 18h45, départ à 19h, 5 km à allure conversation, puis un moment ensemble après la course. Devise : « Soyons nous, soyons NULLL ».",
     "",
-    `- Point de départ habituel : ${DEPART.adresse} (chaque sortie peut annoncer un autre lieu).`,
+    "- Lieu de départ : il change à chaque sortie (le tracé varie) et il est annoncé avec chaque date sur la page Sorties.",
+    "- Il n’y a plus de sortie le samedi.",
     "- Inscription gratuite sur le site : un compte, une inscription à la sortie, un QR code scanné au départ.",
     "- Fondateurs : Tobias Ringot et Tom Brenier ; associée sport et parcours : Romane Fournier.",
     "- Partenaires : Red Bull, Bee Zen.",

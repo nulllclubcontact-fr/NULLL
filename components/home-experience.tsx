@@ -1,7 +1,7 @@
 import Image, { getImageProps } from "next/image";
 import { PastilleNulll } from "./pastille-nulll";
 import Link from "next/link";
-import { DEPART } from "../lib/rendez-vous";
+import { DEPART, RENDEZ_VOUS } from "../lib/rendez-vous";
 import { formaterDateActu, type Actu } from "../lib/actus";
 import type { RunEvent } from "../lib/site-content";
 import { ArrowIcon } from "./ArrowIcon";
@@ -43,7 +43,7 @@ export function HomeExperience({ runs, runsHref, communityHref, aboutHref, local
             <span className="st st-yellow hx-hero-kicker">Le run club gratuit d’Aix-en-Provence</span>
             <span className="st st-pink">On court ensemble</span>
           </h1>
-          <p className="hx-hero-support">On se rencontre, on discute, et on recommence samedi.</p>
+          <p className="hx-hero-support">On se rencontre, on discute, et on recommence jeudi.</p>
           <div className="hx-hero-cta">
             <Link className="hx-pill" href={runsHref}><span>Choisir ma sortie</span><ArrowIcon /></Link>
             <span className="hx-note">Gratuit · tous niveaux · tu peux venir seul</span>
@@ -53,10 +53,10 @@ export function HomeExperience({ runs, runsHref, communityHref, aboutHref, local
 
       <section className="hx-bands" aria-label="Informations pratiques">
         <dl className="hx-band hx-band-pink">
-          <div><dt>Quand</dt><dd>Samedi 9h30</dd></div>
-          <div><dt>Départ</dt><dd>10h</dd></div>
+          <div><dt>Quand</dt><dd>{RENDEZ_VOUS.jour} {RENDEZ_VOUS.heureRdv}</dd></div>
+          <div><dt>Départ</dt><dd>{RENDEZ_VOUS.heureDepart}</dd></div>
           <div><dt>Où</dt><dd>{DEPART.nom}</dd></div>
-          <div><dt>Distance</dt><dd>5 à 6 km</dd></div>
+          <div><dt>Distance</dt><dd>{RENDEZ_VOUS.distance}</dd></div>
           <div><dt>Combien</dt><dd>0 €</dd></div>
         </dl>
       </section>
@@ -69,10 +69,10 @@ export function HomeExperience({ runs, runsHref, communityHref, aboutHref, local
         </figure>
         <div className="hx-dates-copy">
           <h2 id="home-next-runs" className="hx-stack hx-stack-left">
-            <span className="st st-yellow">Le samedi</span>
+            <span className="st st-yellow">Le jeudi soir</span>
             <span className="st st-magenta st-xl">on se retrouve</span>
           </h2>
-          <p className="hx-dates-sub">Un samedi sur deux, au même endroit.<br />Rendez-vous à <strong>9h30</strong>, départ à <strong>10h</strong>.</p>
+          <p className="hx-dates-sub">Un jeudi sur deux, un nouveau tracé à chaque fois.<br />Rendez-vous à <strong>18h45</strong>, départ à <strong>19h</strong>.</p>
           <ol className="hx-runs">
             {runs.length === 0 ? (
               <li className="hx-run">
@@ -112,7 +112,7 @@ export function HomeExperience({ runs, runsHref, communityHref, aboutHref, local
             <span className="st st-pink st-xl">pour les gens.</span>
           </p>
           <p className="st st-lime hx-together-note">Personne ne sera laissé derrière</p>
-          <p className="st st-blue hx-together-pace">5 à 6 km · allure conversation</p>
+          <p className="st st-blue hx-together-pace">5 km · allure conversation</p>
         </div>
       </section>
 
@@ -157,20 +157,20 @@ export function HomeExperience({ runs, runsHref, communityHref, aboutHref, local
         </div>
         <div className="hx-club-copy">
           <h2 id="home-le-club" className="hx-stack hx-stack-left">
-            <span className="st st-pink st-lg">Social sport club</span>
+            <span className="st st-pink st-lg">Run club</span>
             <span className="st st-blue">à Aix-en-Provence</span>
           </h2>
           <p>
-            Nulll Club est un social sport club associatif à Aix-en-Provence. On se retrouve
-            <strong> le samedi à 9h30</strong>, départ à 10h, pour courir ensemble, à une allure qui permet de discuter.
+            Nulll Club est un run club associatif à Aix-en-Provence. On se retrouve
+            <strong> un jeudi sur deux à 18h45</strong>, départ à 19h, pour courir 5 km ensemble, à une allure qui permet de discuter.
             Les prochaines dates et leurs infos pratiques sont sur la page Sorties.
           </p>
           <p>C’est <strong>gratuit</strong>. Tu peux venir une fois pour voir, puis revenir pour les gens.</p>
           <dl className="hx-facts">
             {[
-              { t: "Quand", d: "Un samedi sur deux, rendez-vous 9h30, départ 10h", c: "st-yellow" },
-              { t: "Où", d: DEPART.adresse, c: "st-cream" },
-              { t: "Distance", d: "5 à 6 km, allure conversation", c: "st-lime" },
+              { t: "Quand", d: "Un jeudi sur deux, rendez-vous 18h45, départ 19h", c: "st-yellow" },
+              { t: "Où", d: "Aix-en-Provence, lieu annoncé avec chaque date", c: "st-cream" },
+              { t: "Distance", d: "5 km, allure conversation", c: "st-lime" },
               { t: "Combien", d: "Gratuit, sur inscription", c: "st-pink" }
             ].map((fact) => <div className={`st ${fact.c}`} key={fact.t}><dt>{fact.t}</dt><dd>{fact.d}</dd></div>)}
           </dl>
@@ -189,7 +189,7 @@ export function HomeExperience({ runs, runsHref, communityHref, aboutHref, local
         <div className="hx-explore-grid">
           <ExploreTile href={communityHref} image="/assets/actus/bienvenue/13.webp" alt="Une bande de membres du club discute, canette à la main" label="Le club" text="D’où vient Nulll Club, et pourquoi trois L." couleur="st-pink" />
           <ExploreTile href="/identification" image="/assets/actus/quatrieme-run/05.webp" alt="Un coureur en maillot rose, tout sourire après la sortie" label="S’inscrire" text="Ton compte gratuit : ton QR code et tes photos." couleur="st-yellow" />
-          <ExploreTile href={aboutHref} image="/assets/accueil/contact-sourire.webp" alt="Une membre du club en bonnet, tout sourire après la sortie" label="Contact" text="Une question avant de venir samedi ?" couleur="st-blue" />
+          <ExploreTile href={aboutHref} image="/assets/accueil/contact-sourire.webp" alt="Une membre du club en bonnet, tout sourire après la sortie" label="Contact" text="Une question avant de venir jeudi ?" couleur="st-blue" />
         </div>
       </section>
 

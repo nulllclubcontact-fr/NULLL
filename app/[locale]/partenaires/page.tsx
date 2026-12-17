@@ -63,7 +63,7 @@ const FORMATS = [
 
 const ETAPES = [
   { titre: "Tu nous écris", texte: "Présente ta marque ou ton commerce, et ce que tu imagines avec le club." },
-  { titre: "On en parle", texte: "On te répond, et on cherche ensemble le format qui colle à nos samedis." },
+  { titre: "On en parle", texte: "On te répond, et on cherche ensemble le format qui colle à nos jeudis soir." },
   { titre: "On se retrouve au départ", texte: "Le plus simple pour sentir l’ambiance : venir voir une sortie." }
 ];
 
@@ -75,7 +75,7 @@ export default async function PartenairesPage({ params }: PageProps) {
   const faq = [
     {
       q: "Faut-il être une grande marque ?",
-      a: "Non. Les commerces d’Aix sont les bienvenus. Ce qui compte, c’est l’envie de faire partie du samedi."
+      a: "Non. Les commerces d’Aix sont les bienvenus. Ce qui compte, c’est l’envie de faire partie du jeudi soir."
     },
     {
       q: "Qui me répond ?",
@@ -115,7 +115,7 @@ export default async function PartenairesPage({ params }: PageProps) {
               <span className="st st-pink">Aix se retrouve</span>
             </h1>
             <p className="hx-hero-support">
-              Un samedi sur deux, des Aixois courent ensemble, puis restent pour les gens. Ta marque ou ton commerce peut faire partie de ce moment.
+              Un jeudi sur deux, des Aixois courent ensemble, puis restent pour les gens. Ta marque ou ton commerce peut faire partie de ce moment.
             </p>
             <div className="hx-hero-cta">
               <a className="hx-pill" href="#partenaire-ecrire">

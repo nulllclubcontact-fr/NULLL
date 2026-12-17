@@ -6,7 +6,7 @@ import { LienCompte } from "./lien-compte";
 import { PosterPhoto } from "./PosterPhoto";
 import { FermetureMenu } from "./fermeture-menu";
 import { SuiviDefilement } from "./suivi-defilement";
-import { DEPART } from "../lib/rendez-vous";
+import { DEPART, RENDEZ_VOUS } from "../lib/rendez-vous";
 import { getRoute, getSiteCopy, type Locale, type RouteKey, type RunEvent } from "../lib/site-content";
 
 type ShellCopy = ReturnType<typeof getSiteCopy>;
@@ -124,7 +124,7 @@ export function SiteFooter({ copy, locale }: { copy: ShellCopy; locale: Locale }
         <div className="grid gap-x-10 gap-y-10 lg:grid-cols-[1.2fr_2fr]">
           <div>
             <p className="max-w-sm text-[1.05rem] leading-relaxed text-white/70">
-              Social sport club à Aix-en-Provence. Courir ensemble, couper la semaine, et revenir avec autre chose qu’un chrono.
+              Run club gratuit à Aix-en-Provence. Courir ensemble, couper la semaine, et revenir avec autre chose qu’un chrono.
             </p>
             <p className="mt-5 inline-block -rotate-1 rounded-[2px] bg-[#FFC531] px-3 pb-1 pt-1.5 font-display text-lg uppercase leading-none text-[#141116]">Ouvert à tous · Gratuit</p>
           </div>
@@ -157,8 +157,8 @@ export function SiteFooter({ copy, locale }: { copy: ShellCopy; locale: Locale }
             <div className="col-span-2 sm:col-span-1">
               <p className="font-mono text-xs font-bold uppercase tracking-[.16em] text-white/45">Le rendez-vous</p>
               <ul className="mt-3 space-y-0.5 text-[.95rem] leading-snug text-white/80">
-                <li className="py-0.5">Un samedi sur deux</li>
-                <li className="py-0.5">Rendez-vous <strong className="font-bold text-[#FFC531]">9h30</strong>, départ <strong className="font-bold text-[#FFC531]">10h</strong></li>
+                <li className="py-0.5">{RENDEZ_VOUS.rythme}</li>
+                <li className="py-0.5">Rendez-vous <strong className="font-bold text-[#FFC531]">{RENDEZ_VOUS.heureRdv}</strong>, départ <strong className="font-bold text-[#FFC531]">{RENDEZ_VOUS.heureDepart}</strong></li>
                 <li className="py-0.5">{DEPART.nom}</li>
                 <li className="py-0.5">Gratuit, sur inscription</li>
               </ul>
