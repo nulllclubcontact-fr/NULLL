@@ -2,13 +2,26 @@
 
 ## Présentation
 
-NULLL.CLUB est un Social Run Club basé à Aix-en-Provence.
+Nulll Club (nom officiel ; « NULLL » en stylisation) est un run club basé à Aix-en-Provence.
 
 Le sport est le prétexte. Le véritable objectif est de créer du lien, rapprocher les gens et construire une communauté forte autour d’expériences réelles.
 
-Signature et idée centrale :
+Signature officielle :
 
-> MAKE IT REAL, RENDEZ LE REEL.
+> Soyons nous, soyons NULLL.
+
+## Fiche d’identité (source de vérité, décembre 2026)
+
+- Nom officiel : Nulll Club
+- Positionnement : run club
+- Rythme : un jeudi sur deux
+- Horaire : rendez-vous 18h45, départ 19h
+- Distance : 5 km, allure conversation
+- Lieu : Aix-en-Provence, le tracé change à chaque sortie ; point de départ annoncé avec chaque date
+- Plus de sortie le samedi
+- Slogan : « Soyons nous, soyons NULLL »
+
+Toute info pratique (site, réseaux, annuaires) doit reprendre cette fiche à l’identique.
 
 ## Positionnement
 

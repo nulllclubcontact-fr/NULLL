@@ -15,7 +15,7 @@ import { resolveLocale } from "../../../lib/locale";
 import { buildBreadcrumbSchema, buildEventSchema, buildFaqSchema, buildPageMetadata } from "../../../lib/seo";
 import { getRoute, getSiteCopy, type RunEvent } from "../../../lib/site-content";
 import { listPublicRuns } from "../../../lib/races/repo";
-import { DEPART, SORTIE_ANNONCEE } from "../../../lib/rendez-vous";
+import { DEPART, RENDEZ_VOUS, SORTIE_ANNONCEE } from "../../../lib/rendez-vous";
 
 // Les sorties viennent de la base. La page se regenere au plus tard chaque
 // minute (et aussitot qu'une sortie change dans l'admin) : une sortie
@@ -30,13 +30,9 @@ function instantPresent() {
   return Date.now();
 }
 
-/**
- * Le depart habituel s'ouvre sur ses coordonnees : chercher « parking du
- * chemin de la Cible » en texte ne tombe pas toujours au bon endroit.
- */
+/** Le lieu change a chaque sortie : la carte s'ouvre sur l'adresse de la date. */
 function mapsUrl(run: RunEvent) {
-  const requete = run.location === DEPART.nom ? `${DEPART.latitude},${DEPART.longitude}` : run.address;
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(requete)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(run.address)}`;
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -126,10 +122,10 @@ export default async function RunsPage({ params }: PageProps) {
 
         <section className="hx-bands" aria-label="Informations pratiques">
           <dl className="hx-band hx-band-pink">
-            <div><dt>Quand</dt><dd>Samedi 9h30</dd></div>
-            <div><dt>Départ</dt><dd>10h</dd></div>
+            <div><dt>Quand</dt><dd>{RENDEZ_VOUS.jour} {RENDEZ_VOUS.heureRdv}</dd></div>
+            <div><dt>Départ</dt><dd>{RENDEZ_VOUS.heureDepart}</dd></div>
             <div><dt>Où</dt><dd>{DEPART.nom}</dd></div>
-            <div><dt>Distance</dt><dd>5 à 6 km</dd></div>
+            <div><dt>Distance</dt><dd>{RENDEZ_VOUS.distance}</dd></div>
             <div><dt>Combien</dt><dd>0 €</dd></div>
           </dl>
         </section>

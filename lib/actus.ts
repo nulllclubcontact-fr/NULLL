@@ -1,4 +1,3 @@
-import { DEPART } from "./rendez-vous";
 
 /**
  * Les actus du club. Chaque entree reprend une publication deja faite
@@ -13,7 +12,16 @@ export type Actu = {
   date: string;
   /** Une ou deux phrases : carte d'accueil, meta description, JSON-LD. */
   resume: string;
-  image: { src: string; alt: string };
+  /**
+   * Photo principale. originale : envoyer le fichier tel quel, sans la
+   * retouche automatique du site (Safari n'affichait pas la version
+   * retouchée de la photo des fondateurs).
+   */
+  /**
+   * cadrage : partie de la photo gardée visible en bandeau (CSS
+   * object-position, ex. "50% 20%" = centrée, près du haut).
+   */
+  image: { src: string; alt: string; originale?: boolean; cadrage?: string };
   /** Photos du post d'origine, affichees en galerie sous le texte. */
   galerie?: Array<{ src: string; alt: string; largeur: number; hauteur: number }>;
   /** Rubrique affichee en etiquette au-dessus du titre (facon magazine). */
@@ -38,6 +46,57 @@ export type Actu = {
 };
 
 export const actus: Actu[] = [
+  // Témoignage des fondateurs : à faire relire par Tom et Tobias avant la mise en ligne.
+  {
+    slug: "pas-assez-ambitieux-temoignage-fondateurs",
+    rubrique: "Témoignage",
+    titre: "« Vous êtes pas assez ambitieux ! »",
+    date: "2026-12-16",
+    resume:
+      "Un jour, quelqu’un a sorti ça à Tom et Tobias. Ils n’ont rien lâché. Aujourd’hui, le club a ses habitués, et ils reviennent pour courir comme pour se retrouver.",
+    image: {
+      src: "/assets/photos/fondateurs.webp",
+      alt: "Tobias Ringot et Tom Brenier, fondateurs de Nulll Club, dans une rue d’Aix-en-Provence",
+      originale: true,
+      cadrage: "50% 35%"
+    },
+    sections: [
+      {
+        titre: "La phrase",
+        paragraphes: [
+          "Un jour, quelqu’un a regardé **Tom et Tobias** et leur a lâché : **« Vous êtes pas assez ambitieux ! »**",
+          "Le genre de phrase qui reste dans la tête. Et qui pose une vraie question : c’est quoi, être ambitieux, quand on monte un run club ?"
+        ],
+        citation: "Vous êtes pas assez ambitieux !"
+      },
+      {
+        titre: "Ils ont continué",
+        paragraphes: [
+          "Pas de grand plan pour faire plus gros, plus vite. Tom et Tobias ont gardé leur idée de départ : un rendez-vous **gratuit**, ouvert à **tous les niveaux**, où on court ensemble et où on prend le temps de discuter.",
+          "Alors ils ont continué. Une sortie, puis une autre. Sans rien lâcher."
+        ]
+      },
+      {
+        titre: "Et aujourd’hui ?",
+        paragraphes: [
+          "Aujourd’hui, NULLL a ses **fidèles**. Des têtes qu’on retrouve sortie après sortie, qui viennent pour courir et qui restent pour **les rencontres**.",
+          "Leur ambition, elle est là : que tu te **régales**, que tu aies envie de revenir, et que tu ramènes quelqu’un la fois d’après."
+        ],
+        citation: "L’ambition, c’est que tu aies envie de revenir."
+      },
+      {
+        titre: "À toi de jouer",
+        paragraphes: [
+          "Un jeudi sur deux, **rendez-vous à 18h45, départ à 19h**, pour 5 km. Le lieu est annoncé avec chaque date.",
+          "C’est **gratuit**, tous niveaux, et tu peux venir seul. Les prochaines dates sont sur la page **Sorties**."
+        ]
+      }
+    ],
+    appels: [
+      { label: "Voir les sorties", href: "/fr/runs" },
+      { label: "Découvrir le club", href: "/fr/communaute" }
+    ]
+  },
   {
     slug: "nulll-club-cherche-partenaires",
     rubrique: "Partenaires",
@@ -96,7 +155,7 @@ export const actus: Actu[] = [
     titre: "C’est officiel : Red Bull court avec nous",
     date: "2026-09-26",
     resume:
-      "Les canettes que tu attrapes à l’arrivée ne sont pas là par hasard. Red Bull est désormais partenaire de Nulll Club. Ce que ça change pour tes samedis.",
+      "Les canettes que tu attrapes à l’arrivée ne sont pas là par hasard. Red Bull est désormais partenaire de Nulll Club. Ce que ça change pour tes sorties.",
     image: {
       src: "/assets/actus/red-bull/01.webp",
       alt: "Un membre de Nulll Club, tout sourire, tend une canette Red Bull vers l’objectif"
@@ -125,7 +184,7 @@ export const actus: Actu[] = [
       {
         titre: "Merci",
         paragraphes: [
-          "Merci à [Red Bull](https://www.redbull.com/fr-fr/) de soutenir le club. Rendez-vous au prochain samedi pour trinquer."
+          "Merci à [Red Bull](https://www.redbull.com/fr-fr/) de soutenir le club. Rendez-vous au prochain run pour trinquer."
         ]
       }
     ],
@@ -210,7 +269,7 @@ export const actus: Actu[] = [
       {
         titre: "Et maintenant ?",
         paragraphes: [
-          "On retourne à nos samedis. Les prochaines dates sont sur la page Sorties : c’est **gratuit**, ouvert à tous les niveaux, et tu peux venir seul."
+          "On retourne à nos runs du club. Les prochaines dates sont sur la page Sorties : c’est **gratuit**, ouvert à tous les niveaux, et tu peux venir seul."
         ]
       }
     ],
@@ -394,7 +453,7 @@ export const actus: Actu[] = [
       {
         titre: "Le prochain",
         paragraphes: [
-          "Un samedi sur deux, **rendez-vous à 9h30, départ à 10h**. Le lieu est annoncé avec chaque date.",
+          "Un jeudi sur deux, **rendez-vous à 18h45, départ à 19h**, pour 5 km. Le lieu est annoncé avec chaque date.",
           "Inscris-toi sur le site : tu reçois ton QR code, et tu retrouves ensuite toutes les photos de ta sortie dans ton compte."
         ]
       }
@@ -426,7 +485,7 @@ export const actus: Actu[] = [
           "NULLL, c’était **Tobias et Tom**. C’est désormais **Tobias, Tom et Romane**.",
           "Romane devient associée du club, avec un rôle bien à elle."
         ],
-        citation: "Les parcours que tu cours le samedi, c’est elle qui les choisit."
+        citation: "Les parcours que tu cours le jeudi soir, c’est elle qui les choisit."
       },
       {
         titre: "Le côté sport, c’est elle",
@@ -438,7 +497,7 @@ export const actus: Actu[] = [
       {
         titre: "Viens la croiser",
         paragraphes: [
-          "Le plus simple pour la rencontrer : venir courir. Rendez-vous au départ, un samedi sur deux.",
+          "Le plus simple pour la rencontrer : venir courir. Rendez-vous au départ, un jeudi sur deux.",
           "Tu as un coin d’Aix à faire découvrir au club ? Dis-le-nous, **elle prend**."
         ]
       }
@@ -563,7 +622,7 @@ export const actus: Actu[] = [
   {
     slug: "pourquoi-creer-ton-compte-nulll",
     rubrique: "Ton compte",
-    titre: "Le compte NULLL, ou comment ne plus jamais rater un samedi",
+    titre: "Le compte NULLL, ou comment ne plus jamais rater un run",
     date: "2026-09-26",
     resume:
       "T’inscrire en un clic, recevoir ton QR code, retrouver tes sorties et tes photos. Tout passe par ton compte, et il ne coûte rien. Tour du propriétaire.",
@@ -575,7 +634,7 @@ export const actus: Actu[] = [
       {
         titre: "T’inscrire aux sorties",
         paragraphes: [
-          "Tu choisis ta sortie et tu t’inscris **en un clic**. De notre côté, on sait combien on sera samedi.",
+          "Tu choisis ta sortie et tu t’inscris **en un clic**. De notre côté, on sait combien on sera au départ.",
           "Ton QR code arrive aussitôt par mail."
         ],
         citation: "Le compte est gratuit, comme les sorties."
@@ -630,7 +689,7 @@ export const actus: Actu[] = [
       {
         titre: "Pourquoi s’associer au club",
         paragraphes: [
-          "Un samedi sur deux, des Aixois se retrouvent pour courir, puis **restent pour les gens**.",
+          "Un jeudi sur deux, des Aixois se retrouvent pour courir, puis **restent pour les gens**.",
           "Un partenaire du club, c’est une marque ou un commerce qui fait partie de ce moment, pas un logo de plus sur une banderole."
         ]
       },
@@ -660,7 +719,7 @@ export const actus: Actu[] = [
     titre: "Sur Strava, le club ne s’arrête jamais",
     date: "2026-09-26",
     resume:
-      "Le samedi, on court ensemble. Le reste de la semaine, on se suit sur Strava : l’événement du samedi, les rappels, les sorties de la bande. Pourquoi tu devrais nous rejoindre là-bas aussi.",
+      "Un jeudi soir sur deux, on court ensemble. Le reste du temps, on se suit sur Strava : l’événement du run, les rappels, les sorties de la bande. Pourquoi tu devrais nous rejoindre là-bas aussi.",
     image: {
       src: "/assets/actus/bienvenue/15.webp",
       alt: "Le peloton de Nulll Club sur un chemin ombragé d’Aix-en-Provence"
@@ -676,7 +735,7 @@ export const actus: Actu[] = [
       {
         titre: "Ce que tu y trouves",
         paragraphes: [
-          "L’événement « Social Run du samedi » : clique sur **« Je participe »** pour recevoir les rappels.",
+          "L’événement du prochain run : clique sur **« Je participe »** pour recevoir les rappels.",
           "Les publications du club, les sorties des membres et le classement de la semaine."
         ]
       },
@@ -719,7 +778,7 @@ export const actus: Actu[] = [
       { src: "/assets/actus/bienvenue/12.webp", alt: "Un coureur reçoit une Red Bull à l’arrivée", largeur: 1200, hauteur: 1600 },
       { src: "/assets/actus/bienvenue/13.webp", alt: "Quatre membres du club, canettes en main", largeur: 1066, hauteur: 1600 },
       { src: "/assets/actus/bienvenue/14.webp", alt: "Un coureur pose au milieu des arbres", largeur: 1066, hauteur: 1600 },
-      { src: "/assets/actus/bienvenue/15.webp", alt: "Le peloton du samedi sur un chemin ombragé", largeur: 1067, hauteur: 1600 },
+      { src: "/assets/actus/bienvenue/15.webp", alt: "Le peloton du club sur un chemin ombragé", largeur: 1067, hauteur: 1600 },
       { src: "/assets/actus/bienvenue/16.webp", alt: "Une coureuse en lunettes de soleil attrape une Red Bull", largeur: 1200, hauteur: 1600 },
       { src: "/assets/actus/bienvenue/17.webp", alt: "Un coureur reçoit une canette au retour", largeur: 1200, hauteur: 1600 },
       { src: "/assets/actus/bienvenue/18.webp", alt: "Deux coureurs font les pitres avec une Bee Zen", largeur: 1066, hauteur: 1600 },
@@ -729,7 +788,7 @@ export const actus: Actu[] = [
       {
         titre: "Pas de chrono, pas de pression",
         paragraphes: [
-          "Ici, **pas de chrono ni de pression** : un samedi sur deux à 9h30, on court ensemble 5 à 10 km à allure conversation.",
+          "Ici, **pas de chrono ni de pression** : un jeudi sur deux à 18h45, on court ensemble 5 km à allure conversation.",
           "Tu peux **venir seul** : c’est justement pour ça qu’on court en groupe."
         ],
         citation: "Le sport n’est qu’un prétexte. Soyons nous, soyons NULLL."
@@ -737,13 +796,13 @@ export const actus: Actu[] = [
       {
         titre: "Le départ",
         paragraphes: [
-          `Rendez-vous au ${DEPART.nom.replace(/^Parking/, "parking")}, ${DEPART.repere}, à Aix-en-Provence.`
+          "Le tout premier départ a été donné au parking du chemin de la Cible, près du lycée Émile Zola. Aujourd’hui, le tracé change à chaque sortie : le point de départ est annoncé avec chaque date."
         ]
       },
       {
         titre: "Comment venir",
         paragraphes: [
-          "Sur Strava, clique sur « Je participe » dans l’événement « Social Run du samedi » du club Nulll Club pour recevoir les rappels.",
+          "Sur Strava, clique sur « Je participe » dans l’événement du prochain run du club Nulll Club pour recevoir les rappels.",
           "Et surtout, **inscris-toi sur le site** de NULLL : tu peux gagner des canettes, et même retrouver tes photos du run.",
           "Soyons nous. Soyons NULLL 🧡"
         ]

@@ -66,7 +66,7 @@ export default async function ContactPage({ params }: PageProps) {
           </div>
         </section>
 
-        <RubanVitesse className="hx-ruban" texte="Une question avant samedi ? On répond ✱ " />
+        <RubanVitesse className="hx-ruban" texte="Une question avant jeudi ? On répond ✱ " />
 
         {/* ---------------- COMMERCANTS ---------------- */}
         <section className="px-[max(5vw,20px)] py-24 sm:py-28" aria-labelledby="contact-partenaires">

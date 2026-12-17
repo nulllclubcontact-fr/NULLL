@@ -23,7 +23,7 @@ export function CreateRaceForm() {
         <div className="grid gap-3.5 sm:grid-cols-2">
           <label className="account-field grid gap-2 font-mono text-xs font-black uppercase">
             <span>Titre</span>
-            <input className="field" defaultValue={v.title} name="title" placeholder="Sortie du samedi" required />
+            <input className="field" defaultValue={v.title} name="title" placeholder="Run du jeudi soir" required />
           </label>
           <label className="account-field grid gap-2 font-mono text-xs font-black uppercase">
             <span>Départ</span>
@@ -43,7 +43,7 @@ export function CreateRaceForm() {
         <div className="grid gap-3.5 sm:grid-cols-2">
           <label className="account-field grid gap-2 font-mono text-xs font-black uppercase">
             <span>Lieu de départ</span>
-            <input className="field" defaultValue={v.location} name="location" placeholder="Parking du chemin de la Cible" />
+            <input className="field" defaultValue={v.location} name="location" placeholder="Point de départ de cette sortie" />
           </label>
           <label className="account-field grid gap-2 font-mono text-xs font-black uppercase">
             <span>Adresse</span>

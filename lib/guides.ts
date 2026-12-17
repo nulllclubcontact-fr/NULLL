@@ -40,20 +40,20 @@ export const GUIDES: Guide[] = [
     titre: "Courir à Aix-en-Provence : le guide pour s’y mettre (et ne plus lâcher)",
     seoTitle: "Courir à Aix-en-Provence : parcours, horaires, groupes",
     description:
-      "Courir à Aix-en-Provence : où aller, à quelle heure partir, comment gérer la chaleur et le mistral, et où trouver un groupe gratuit le samedi.",
+      "Courir à Aix-en-Provence : où aller, à quelle heure partir, comment gérer la chaleur et le mistral, et où trouver un groupe gratuit le jeudi soir.",
     resume:
       "Des parcs en plein centre, la Sainte-Victoire à l’horizon, du soleil presque toute l’année : Aix est faite pour courir. Encore faut-il savoir où, quand, et avec qui. Voici tout ce qu’on aurait aimé savoir avant notre premier footing ici.",
     enBref: [
       "En ville, le parc Jourdan et le parc de la Torse sont les deux spots les plus simples pour un footing.",
       "Hors de la ville, le plateau de Bibémus, les barrages de Bimont et Zola et la Sainte-Victoire offrent du trail.",
       "De mai à septembre, cours tôt le matin ou en fin de journée : la chaleur monte vite à Aix.",
-      "Pour courir en groupe gratuitement, Nulll Club donne rendez-vous un samedi sur deux à 9h30, départ 10h."
+      "Pour courir en groupe gratuitement, Nulll Club donne rendez-vous un jeudi sur deux à 18h45, départ 19h."
     ],
     image: { src: "/assets/guides/couvertures/courir-a-aix-en-provence.webp", alt: "Le peloton du club court sur une route ombragée, le long d’un mur" },
     photos: [
       { src: "/assets/actus/quatrieme-run/03.webp", alt: "Le groupe file sur un chemin bordé d’une barrière en bois, sous les arbres", largeur: 900, hauteur: 1600 },
       { src: "/assets/actus/parc-de-la-torse/peloton.webp", alt: "Le peloton du club longe une barrière en bois au parc de la Torse", largeur: 1600, hauteur: 900 },
-      { src: "/assets/actus/bienvenue/15.webp", alt: "Le peloton du samedi sur un chemin ombragé", largeur: 1067, hauteur: 1600 },
+      { src: "/assets/actus/bienvenue/15.webp", alt: "Le peloton du club sur un chemin ombragé", largeur: 1067, hauteur: 1600 },
       { src: "/assets/actus/quatrieme-run/08.webp", alt: "Le groupe se retrouve sur la pelouse après la course", largeur: 1600, hauteur: 900 }
     ],
     sections: [
@@ -93,7 +93,7 @@ export const GUIDES: Guide[] = [
         titre: "Courir seul ou en groupe ?",
         paragraphes: [
           "Courir seul, c’est pratique. Mais c’est aussi le meilleur moyen de lâcher au bout de trois semaines. Avoir **un rendez-vous fixe** et des gens qui t’attendent change tout.",
-          "C’est pour ça qu’on a créé Nulll Club : un **run club gratuit** à Aix, un samedi sur deux, à une allure qui permet de discuter. Rendez-vous à **9h30, départ 10h**, pour 5 à 6 km, et personne n’est laissé derrière. Les dates sont sur la page [Sorties](/fr/runs)."
+          "C’est pour ça qu’on a créé Nulll Club : un **run club gratuit** à Aix, un jeudi sur deux, à une allure qui permet de discuter. Rendez-vous à **18h45, départ 19h**, pour 5 km, et personne n’est laissé derrière. Les dates sont sur la page [Sorties](/fr/runs)."
         ],
         citation: "Un rendez-vous fixe et des gens qui t’attendent : c’est ça qui fait tenir l’habitude."
       }
@@ -101,27 +101,27 @@ export const GUIDES: Guide[] = [
     faq: [
       { q: "Où courir à Aix-en-Provence quand on habite le centre ?", a: "Le parc Jourdan est le plus simple : il est en plein centre et ombragé. Le parc de la Torse, un peu plus à l’est, offre des chemins de terre le long du ruisseau." },
       { q: "À quelle heure courir à Aix en été ?", a: "Tôt le matin, avant 9h, ou en fin de journée, après 19h. La chaleur monte vite à Aix de mai à septembre, et il faut toujours emporter de l’eau." },
-      { q: "Existe-t-il un club de course gratuit à Aix-en-Provence ?", a: "Oui. Nulll Club organise un social run gratuit un samedi sur deux à Aix : rendez-vous à 9h30, départ à 10h, pour 5 à 6 km à allure conversation. Il suffit de créer un compte et de s’inscrire à la sortie." },
+      { q: "Existe-t-il un club de course gratuit à Aix-en-Provence ?", a: "Oui. Nulll Club organise un run gratuit un jeudi sur deux à Aix : rendez-vous à 18h45, départ à 19h, pour 5 km à allure conversation. Il suffit de créer un compte et de s’inscrire à la sortie." },
       { q: "Peut-on courir sur la Sainte-Victoire ?", a: "Oui, ses sentiers sont très prisés des traileurs, mais exigeants. Vérifie les conditions d’accès avant de partir : en été, l’accès aux massifs peut être limité à cause du risque d’incendie." }
     ],
     liens: ["ou-courir-a-aix-en-provence", "commencer-la-course-a-pied", "run-club-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "run-club-aix-en-provence",
     chemin: "/fr/run-club-aix-en-provence",
     rubrique: "Run club",
     titre: "Run club à Aix-en-Provence : pourquoi tout le monde s’y met (et comment nous rejoindre)",
-    seoTitle: "Run club à Aix-en-Provence : gratuit, le samedi | Nulll Club",
+    seoTitle: "Run club à Aix-en-Provence : gratuit, le jeudi soir | Nulll Club",
     description:
-      "Un run club gratuit à Aix-en-Provence : Nulll Club court un samedi sur deux, 9h30, 5 à 6 km à allure conversation. Comment ça marche et comment venir.",
+      "Un run club gratuit à Aix-en-Provence : Nulll Club court un jeudi sur deux, 18h45, 5 km à allure conversation. Comment ça marche et comment venir.",
     resume:
-      "Le run club, c’est le nouveau rendez-vous des villes. Pas de chrono, pas de licence, juste des gens qui courent ensemble et restent pour discuter. À Aix, c’est Nulll Club. On t’explique le concept, le déroulé d’un samedi, et comment venir la première fois.",
+      "Le run club, c’est le nouveau rendez-vous des villes. Pas de chrono, pas de licence, juste des gens qui courent ensemble et restent pour discuter. À Aix, c’est Nulll Club. On t’explique le concept, le déroulé d’un jeudi soir, et comment venir la première fois.",
     enBref: [
       "Nulll Club est un run club gratuit à Aix-en-Provence, ouvert à tous les niveaux.",
-      "On court un samedi sur deux : rendez-vous 9h30, départ 10h, au parking du chemin de la Cible.",
-      "La sortie fait 5 à 6 km à allure conversation, et personne n’est laissé derrière.",
+      "On court un jeudi sur deux : rendez-vous 18h45, départ 19h, lieu annoncé avec chaque date.",
+      "La sortie fait 5 km à allure conversation, et personne n’est laissé derrière.",
       "Pour venir, il suffit de créer un compte gratuit et de s’inscrire à la sortie : tu reçois un QR code."
     ],
     image: { src: "/assets/guides/couvertures/run-club-aix-en-provence.webp", alt: "Les membres du club se retrouvent autour de la table avant la sortie" },
@@ -144,15 +144,15 @@ export const GUIDES: Guide[] = [
         titre: "Nulll Club, le run club d’Aix",
         paragraphes: [
           "Nulll Club est une **association** créée en 2026 à Aix-en-Provence par Tobias et Tom, rejoints ensuite par Romane, qui prépare les sorties et choisit les parcours.",
-          "Le principe tient en une phrase : un **social run gratuit**, un samedi sur deux, ouvert à tous les niveaux. Tu peux venir seul : c’est justement pour ça qu’on court en groupe."
+          "Le principe tient en une phrase : un **run gratuit**, un jeudi sur deux, ouvert à tous les niveaux. Tu peux venir seul : c’est justement pour ça qu’on court en groupe."
         ]
       },
       {
-        titre: "Un samedi type, minute par minute",
+        titre: "Un jeudi soir type, minute par minute",
         paragraphes: [
-          "**9h30** : on se retrouve au parking du chemin de la Cible, près du lycée Émile Zola. L’équipe scanne ton QR code à l’arrivée.",
-          "**10h** : départ. On court **5 à 6 km** à une allure qui permet de parler. Les plus rapides attendent les autres, et personne ne finit seul.",
-          "**Après la course** : c’est là que tout se joue. Ravito, canettes de nos partenaires, discussions qui durent plus longtemps que la sortie. Certains samedis, il y a même de la musique."
+          "**18h45** : on se retrouve au point de départ annoncé avec la date. Le tracé change à chaque sortie. L’équipe scanne ton QR code à l’arrivée.",
+          "**19h** : départ. On court **5 km** à une allure qui permet de parler. Les plus rapides attendent les autres, et personne ne finit seul.",
+          "**Après la course** : c’est là que tout se joue. Ravito, canettes de nos partenaires, discussions qui durent plus longtemps que la sortie. Certains soirs, il y a même de la musique."
         ]
       },
       {
@@ -172,14 +172,14 @@ export const GUIDES: Guide[] = [
     ],
     faq: [
       { q: "Le run club Nulll Club est-il gratuit ?", a: "Oui, totalement. Il faut seulement créer un compte gratuit sur le site et s’inscrire à la sortie choisie." },
-      { q: "Quand et où a lieu le run club ?", a: "Un samedi sur deux, rendez-vous à 9h30 et départ à 10h, au parking du chemin de la Cible, près du lycée Émile Zola, à Aix-en-Provence. Chaque sortie annonce son point de départ sur la page Sorties." },
-      { q: "Quel niveau faut-il pour venir ?", a: "Aucun niveau minimum. On court 5 à 6 km à allure conversation et personne n’est laissé derrière." },
+      { q: "Quand et où a lieu le run club ?", a: "Un jeudi sur deux, rendez-vous à 18h45 et départ à 19h, à Aix-en-Provence. Le tracé change à chaque sortie : le point de départ est annoncé avec chaque date sur la page Sorties." },
+      { q: "Quel niveau faut-il pour venir ?", a: "Aucun niveau minimum. On court 5 km à allure conversation et personne n’est laissé derrière." },
       { q: "Peut-on venir seul ?", a: "Oui. Le run club est justement pensé pour rencontrer du monde : tu peux venir seul et repartir avec des gens." },
       { q: "Faut-il une licence ou un certificat médical ?", a: "Non, le run club n’est pas une compétition. Il suffit de s’inscrire à la sortie sur le site." }
     ],
     liens: ["rencontrer-des-gens-a-aix-en-provence", "commencer-la-course-a-pied", "nouveau-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "commencer-la-course-a-pied",
@@ -239,7 +239,7 @@ export const GUIDES: Guide[] = [
         titre: "Le vrai secret : ne pas courir seul",
         paragraphes: [
           "La motivation, ça va et ça vient. Ce qui fait tenir, c’est **un rendez-vous** et des gens qui t’attendent. Courir en groupe rend aussi les kilomètres beaucoup plus courts.",
-          "À Aix, [Nulll Club](/fr/run-club-aix-en-provence) organise un social run gratuit un samedi sur deux, à allure conversation. Les débutants y sont les bienvenus : on court **5 à 6 km**, et personne n’est laissé derrière."
+          "À Aix, [Nulll Club](/fr/run-club-aix-en-provence) organise un run gratuit un jeudi sur deux, à allure conversation. Les débutants y sont les bienvenus : on court **5 km**, et personne n’est laissé derrière."
         ]
       }
     ],
@@ -247,11 +247,11 @@ export const GUIDES: Guide[] = [
       { q: "Combien de temps faut-il pour courir 5 km quand on débute ?", a: "En alternant marche et course trois fois par semaine, la plupart des débutants courent 30 minutes d’affilée, soit environ 4 à 5 km, au bout de 8 semaines environ." },
       { q: "Combien de fois par semaine courir quand on commence ?", a: "Trois séances par semaine suffisent, avec un jour de repos entre chaque pour laisser le corps récupérer." },
       { q: "Quelle allure pour débuter la course à pied ?", a: "Une allure où tu peux tenir une conversation. Si tu es trop essoufflé pour parler, ralentis ou marche." },
-      { q: "Peut-on débuter la course à pied en groupe ?", a: "Oui, c’est même recommandé. À Aix-en-Provence, Nulll Club accueille les débutants un samedi sur deux, gratuitement, à allure conversation." }
+      { q: "Peut-on débuter la course à pied en groupe ?", a: "Oui, c’est même recommandé. À Aix-en-Provence, Nulll Club accueille les débutants un jeudi sur deux, gratuitement, à allure conversation." }
     ],
     liens: ["run-club-aix-en-provence", "courir-a-aix-en-provence", "ou-courir-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "ou-courir-a-aix-en-provence",
@@ -289,7 +289,7 @@ export const GUIDES: Guide[] = [
         titre: "Le parc de la Torse, notre terrain de jeu",
         paragraphes: [
           "À l’est du centre, le parc de la Torse suit le ruisseau qui lui donne son nom. On y court sur des **chemins de terre**, entre les arbres et les passerelles, loin du bruit des voitures.",
-          "C’est l’un des spots favoris de [Nulll Club](/fr/run-club-aix-en-provence) : le club y a donné rendez-vous pour plusieurs de ses social runs. **Idéal pour** : courir à l’ombre et changer du bitume."
+          "C’est l’un des spots favoris de [Nulll Club](/fr/run-club-aix-en-provence) : le club y a donné rendez-vous pour plusieurs de ses runs. **Idéal pour** : courir à l’ombre et changer du bitume."
         ],
         citation: "De la terre sous les pieds et de l’ombre au-dessus : la Torse, c’est notre spot."
       },
@@ -317,7 +317,7 @@ export const GUIDES: Guide[] = [
       {
         titre: "Le plus simple : courir avec nous",
         paragraphes: [
-          "Tu ne connais pas encore les chemins ? Laisse-nous faire. Un samedi sur deux, Nulll Club part en groupe, à allure conversation, sur un parcours préparé à l’avance par Romane.",
+          "Tu ne connais pas encore les chemins ? Laisse-nous faire. Un jeudi sur deux, Nulll Club part en groupe, à allure conversation, sur un parcours préparé à l’avance par Romane, et différent à chaque fois.",
           "C’est gratuit, ouvert à tous, et le point de départ est annoncé avec chaque date sur la page [Sorties](/fr/runs). Pour les conseils de saison, lis aussi [Courir à Aix-en-Provence](/fr/courir-a-aix-en-provence)."
         ]
       }
@@ -330,7 +330,7 @@ export const GUIDES: Guide[] = [
     ],
     liens: ["courir-a-aix-en-provence", "run-club-aix-en-provence", "que-faire-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "rencontrer-des-gens-a-aix-en-provence",
@@ -346,7 +346,7 @@ export const GUIDES: Guide[] = [
       "Le plus efficace pour rencontrer des gens : une activité régulière en groupe, au même endroit, à la même heure.",
       "Le sport collectif sans compétition, comme un run club, est idéal : on parle en bougeant, puis on reste après.",
       "Les associations, le bénévolat et les événements culturels d’Aix sont d’autres portes d’entrée.",
-      "Nulll Club organise un social run gratuit un samedi sur deux, pensé pour venir seul et repartir avec des gens."
+      "Nulll Club organise un run gratuit un jeudi sur deux, pensé pour venir seul et repartir avec des gens."
     ],
     image: { src: "/assets/guides/couvertures/rencontrer-des-gens-a-aix-en-provence.webp", alt: "Deux coureuses éclatent de rire après la sortie" },
     photos: [
@@ -390,19 +390,19 @@ export const GUIDES: Guide[] = [
         titre: "Venir seul, sans stress",
         paragraphes: [
           "La plus grande peur, c’est d’arriver seul dans un groupe où tout le monde se connaît. Chez Nulll Club, **tu peux venir seul** : le format est pensé pour ça, et l’équipe est là pour t’accueillir.",
-          "Le rendez-vous est **gratuit**, un samedi sur deux, à 9h30. Crée ton compte, choisis ta date sur la page [Sorties](/fr/runs), et viens comme tu es."
+          "Le rendez-vous est **gratuit**, un jeudi sur deux, à 18h45. Crée ton compte, choisis ta date sur la page [Sorties](/fr/runs), et viens comme tu es."
         ]
       }
     ],
     faq: [
       { q: "Comment rencontrer des gens à Aix-en-Provence ?", a: "Le plus efficace est de rejoindre une activité régulière en groupe : un run club comme Nulll Club, une association, du bénévolat ou un cours hebdomadaire. La répétition crée les amitiés." },
       { q: "Peut-on venir seul à un run club ?", a: "Oui. À Nulll Club, le format est justement pensé pour ça : tu peux venir seul et repartir avec des gens." },
-      { q: "Quelle activité gratuite pour rencontrer du monde à Aix ?", a: "Le social run de Nulll Club est gratuit, un samedi sur deux à Aix-en-Provence, ouvert à tous les niveaux." },
+      { q: "Quelle activité gratuite pour rencontrer du monde à Aix ?", a: "Le run de Nulll Club est gratuit, un jeudi sur deux à Aix-en-Provence, ouvert à tous les niveaux." },
       { q: "Comment se faire des amis quand on est nouveau à Aix ?", a: "Choisis une ou deux activités régulières et tiens-les plusieurs semaines. Revoir les mêmes personnes est ce qui transforme une rencontre en amitié." }
     ],
     liens: ["nouveau-a-aix-en-provence", "run-club-aix-en-provence", "sortir-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "nouveau-a-aix-en-provence",
@@ -418,7 +418,7 @@ export const GUIDES: Guide[] = [
       "Aix-en-Provence compte près de 150 000 habitants et un centre historique qui se parcourt à pied.",
       "Les marchés du centre, le Cours Mirabeau et les places animées sont les meilleurs endroits pour prendre ses repères.",
       "Marseille est à une trentaine de kilomètres : la mer est facile d’accès.",
-      "Pour rencontrer du monde vite, rejoins une activité régulière, comme le social run gratuit de Nulll Club."
+      "Pour rencontrer du monde vite, rejoins une activité régulière, comme le run club gratuit de Nulll Club, un jeudi soir sur deux."
     ],
     image: { src: "/assets/guides/couvertures/nouveau-a-aix-en-provence.webp", alt: "Trois membres du club sourient dans le parc" },
     photos: [
@@ -454,26 +454,26 @@ export const GUIDES: Guide[] = [
         titre: "Trouver son sport et ses gens",
         paragraphes: [
           "Le meilleur raccourci pour s’intégrer, c’est une **activité régulière**. Sport, association, bénévolat : choisis quelque chose qui revient chaque semaine, et tiens-le un mois.",
-          "On a créé [Nulll Club](/fr/run-club-aix-en-provence) pour ça. Un samedi sur deux, on court ensemble **gratuitement**, à allure conversation, puis on reste discuter. Tu peux venir seul : c’est justement pour ça qu’on court en groupe. Lis aussi [Rencontrer des gens à Aix](/fr/guide/rencontrer-des-gens-a-aix-en-provence)."
+          "On a créé [Nulll Club](/fr/run-club-aix-en-provence) pour ça. Un jeudi sur deux, on court ensemble **gratuitement**, à allure conversation, puis on reste discuter. Tu peux venir seul : c’est justement pour ça qu’on court en groupe. Lis aussi [Rencontrer des gens à Aix](/fr/guide/rencontrer-des-gens-a-aix-en-provence)."
         ]
       },
       {
         titre: "Ta checklist du premier mois",
         paragraphes: [
           "**Semaine 1** : marche le centre, repère ta boulangerie et ton marché. **Semaine 2** : visite un musée, comme le musée Granet, et monte voir la Sainte-Victoire depuis le Terrain des Peintres.",
-          "**Semaine 3** : rejoins une activité régulière, par exemple un samedi avec nous. **Semaine 4** : sors un soir avec les gens rencontrés. Pour les idées, lis [Sortir à Aix-en-Provence](/fr/guide/sortir-a-aix-en-provence)."
+          "**Semaine 3** : rejoins une activité régulière, par exemple un jeudi soir avec nous. **Semaine 4** : sors un soir avec les gens rencontrés. Pour les idées, lis [Sortir à Aix-en-Provence](/fr/guide/sortir-a-aix-en-provence)."
         ]
       }
     ],
     faq: [
-      { q: "Comment s’intégrer quand on arrive à Aix-en-Provence ?", a: "Rejoins une activité régulière en groupe dès les premières semaines : sport, association ou bénévolat. Le social run gratuit de Nulll Club, un samedi sur deux, est ouvert à tous et pensé pour venir seul." },
+      { q: "Comment s’intégrer quand on arrive à Aix-en-Provence ?", a: "Rejoins une activité régulière en groupe dès les premières semaines : sport, association ou bénévolat. Le run gratuit de Nulll Club, un jeudi sur deux, est ouvert à tous et pensé pour venir seul." },
       { q: "Quels sont les quartiers à connaître à Aix ?", a: "Le centre historique autour du Cours Mirabeau, le quartier Mazarin au sud du Cours, et les abords de la place de l’Hôtel de Ville et de la cathédrale Saint-Sauveur." },
       { q: "Quand ont lieu les marchés à Aix-en-Provence ?", a: "La place Richelme accueille un marché de producteurs chaque matin. Les grands marchés du centre ont lieu le mardi, le jeudi et le samedi matin." },
       { q: "Aix est-elle loin de la mer ?", a: "Marseille et la Méditerranée sont à une trentaine de kilomètres d’Aix-en-Provence." }
     ],
     liens: ["rencontrer-des-gens-a-aix-en-provence", "que-faire-a-aix-en-provence", "run-club-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "que-faire-a-aix-en-provence",
@@ -489,7 +489,7 @@ export const GUIDES: Guide[] = [
       "Incontournables : le Cours Mirabeau, le vieil Aix, la cathédrale Saint-Sauveur et le quartier Mazarin.",
       "Sur les pas de Cézanne : son atelier, le Terrain des Peintres et le plateau de Bibémus.",
       "Culture : le musée Granet, l’Hôtel de Caumont, la Fondation Vasarely et le Festival d’Aix en juillet.",
-      "Plein air : la Sainte-Victoire, les barrages de Bimont et Zola, et le social run gratuit de Nulll Club."
+      "Plein air : la Sainte-Victoire, les barrages de Bimont et Zola, et le run club gratuit de Nulll Club, un jeudi soir sur deux."
     ],
     image: { src: "/assets/guides/couvertures/que-faire-a-aix-en-provence.webp", alt: "Une coureuse et un coureur discutent dans le parc après la sortie" },
     photos: [
@@ -532,19 +532,19 @@ export const GUIDES: Guide[] = [
         titre: "Les idées gratuites",
         paragraphes: [
           "Flâner dans le centre, admirer les fontaines, faire le tour des **marchés** du matin, monter au Terrain des Peintres ou pique-niquer au parc : beaucoup des meilleures choses à faire à Aix ne coûtent rien.",
-          "Et un samedi sur deux, viens courir avec [Nulll Club](/fr/run-club-aix-en-provence) : c’est **gratuit**, ouvert à tous, et c’est une façon originale de découvrir Aix tout en rencontrant du monde."
+          "Et un jeudi sur deux, viens courir avec [Nulll Club](/fr/run-club-aix-en-provence) : c’est **gratuit**, ouvert à tous, et c’est une façon originale de découvrir Aix tout en rencontrant du monde."
         ]
       }
     ],
     faq: [
       { q: "Que faire à Aix-en-Provence en une journée ?", a: "Le Cours Mirabeau, le vieil Aix et la cathédrale Saint-Sauveur le matin, un marché, puis le musée Granet ou l’atelier de Cézanne l’après-midi, et le Terrain des Peintres pour la vue sur la Sainte-Victoire." },
-      { q: "Que faire gratuitement à Aix-en-Provence ?", a: "Flâner dans le centre historique, faire les marchés, monter au Terrain des Peintres, se balader au parc Jourdan, ou courir avec Nulll Club un samedi sur deux." },
-      { q: "Que faire à Aix-en-Provence le week-end ?", a: "Le samedi matin, les marchés et le social run de Nulll Club. Le dimanche, une randonnée autour de la Sainte-Victoire ou des barrages de Bimont et Zola." },
+      { q: "Que faire gratuitement à Aix-en-Provence ?", a: "Flâner dans le centre historique, faire les marchés, monter au Terrain des Peintres, se balader au parc Jourdan, ou courir avec Nulll Club un jeudi sur deux." },
+      { q: "Que faire à Aix-en-Provence le week-end ?", a: "Le samedi matin, les marchés. Le dimanche, une randonnée autour de la Sainte-Victoire ou des barrages de Bimont et Zola." },
       { q: "Quand a lieu le Festival d’Aix-en-Provence ?", a: "Le Festival d’Aix-en-Provence, consacré à l’art lyrique, se tient chaque année en juillet." }
     ],
     liens: ["sortie-a-aix-en-provence", "sortir-a-aix-en-provence", "ou-courir-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "sortie-a-aix-en-provence",
@@ -553,11 +553,11 @@ export const GUIDES: Guide[] = [
     titre: "Idée de sortie à Aix-en-Provence : 10 plans pour ton prochain week-end",
     seoTitle: "Idée de sortie à Aix-en-Provence : 10 plans pour le week-end",
     description:
-      "Une idée de sortie à Aix-en-Provence ce week-end ? Marchés, social run gratuit, Sainte-Victoire, musées, pique-nique, mer : 10 plans testés.",
+      "Une idée de sortie à Aix-en-Provence ce week-end ? Marchés, Sainte-Victoire, musées, pique-nique, mer, run club gratuit : 10 plans testés.",
     resume:
       "Le week-end arrive et tu n’as toujours pas de plan ? On a listé dix sorties à faire à Aix et autour, seul, entre amis ou en famille. Du samedi matin au dimanche soir, tu n’as plus d’excuse.",
     enBref: [
-      "Samedi matin : le marché, puis un social run gratuit avec Nulll Club, un samedi sur deux.",
+      "Samedi matin : le marché. Et pour lancer le week-end en avance, le run gratuit de Nulll Club, un jeudi soir sur deux.",
       "En plein air : randonnée à la Sainte-Victoire, barrages de Bimont et Zola, pique-nique au parc Jourdan.",
       "Culture : musée Granet, Hôtel de Caumont, atelier de Cézanne, Terrain des Peintres.",
       "Envie de mer : Marseille et la Méditerranée sont à une trentaine de kilomètres."
@@ -573,7 +573,7 @@ export const GUIDES: Guide[] = [
         titre: "Le samedi matin, à l’aixoise",
         paragraphes: [
           "**1. Le marché.** Commence par la place Richelme et son marché de producteurs, puis file vers les grands marchés du centre, le samedi matin. Fruits, fromages, fleurs : c’est le meilleur moyen de démarrer la journée.",
-          "**2. Le social run.** Un samedi sur deux, rejoins [Nulll Club](/fr/run-club-aix-en-provence) : rendez-vous à **9h30, départ 10h**, 5 à 6 km à allure conversation, puis ravito et discussions. C’est **gratuit**, et tu peux venir seul.",
+          "**2. Le run, la veille du week-end.** Un jeudi sur deux, rejoins [Nulll Club](/fr/run-club-aix-en-provence) : rendez-vous à **18h45, départ 19h**, 5 km à allure conversation, puis ravito et discussions. C’est **gratuit**, et tu peux venir seul.",
           "**3. Le café en terrasse.** Après l’effort, le Cours Mirabeau et les places du centre t’attendent pour un café au soleil."
         ],
         citation: "Le plan parfait : marché, run, terrasse. Dans cet ordre."
@@ -608,14 +608,14 @@ export const GUIDES: Guide[] = [
       }
     ],
     faq: [
-      { q: "Quelle sortie faire à Aix-en-Provence ce week-end ?", a: "Le samedi matin, le marché puis le social run gratuit de Nulll Club, un samedi sur deux. Le dimanche, une randonnée à la Sainte-Victoire ou aux barrages de Bimont et Zola." },
-      { q: "Quelle sortie gratuite à Aix-en-Provence ?", a: "Les marchés, le Terrain des Peintres, un pique-nique au parc Jourdan, une randonnée autour d’Aix, ou le social run de Nulll Club." },
+      { q: "Quelle sortie faire à Aix-en-Provence ce week-end ?", a: "Le samedi matin, le marché. Le jeudi soir d’avant, un jeudi sur deux, le run gratuit de Nulll Club. Le dimanche, une randonnée à la Sainte-Victoire ou aux barrages de Bimont et Zola." },
+      { q: "Quelle sortie gratuite à Aix-en-Provence ?", a: "Les marchés, le Terrain des Peintres, un pique-nique au parc Jourdan, une randonnée autour d’Aix, ou le run club gratuit de Nulll Club, un jeudi soir sur deux." },
       { q: "Quelle sortie faire à Aix quand il fait chaud ?", a: "Le matin tôt pour les activités en plein air, puis un musée l’après-midi, comme le musée Granet ou l’Hôtel de Caumont." },
-      { q: "Quelle sortie entre amis à Aix-en-Provence ?", a: "Un social run avec Nulll Club suivi d’un café en terrasse, ou un pique-nique au parc Jourdan avec des produits du marché." }
+      { q: "Quelle sortie entre amis à Aix-en-Provence ?", a: "Le run du jeudi soir avec Nulll Club suivi d’un verre en terrasse, ou un pique-nique au parc Jourdan avec des produits du marché." }
     ],
     liens: ["que-faire-a-aix-en-provence", "sortir-a-aix-en-provence", "rencontrer-des-gens-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "sortir-a-aix-en-provence",
@@ -673,7 +673,7 @@ export const GUIDES: Guide[] = [
         titre: "Sortir et rencontrer du monde",
         paragraphes: [
           "Arriver dans une ville et ne connaître personne avec qui sortir, c’est frustrant. Le plus simple, c’est de commencer par une activité en journée, puis de prolonger le soir avec les gens rencontrés.",
-          "C’est exactement ce qui se passe chez nous : on se rencontre en courant le samedi, et on finit par sortir ensemble. Lis aussi [Rencontrer des gens à Aix-en-Provence](/fr/guide/rencontrer-des-gens-a-aix-en-provence)."
+          "C’est exactement ce qui se passe chez nous : on se rencontre en courant le jeudi soir, et on finit par sortir ensemble. Lis aussi [Rencontrer des gens à Aix-en-Provence](/fr/guide/rencontrer-des-gens-a-aix-en-provence)."
         ]
       }
     ],
@@ -681,11 +681,11 @@ export const GUIDES: Guide[] = [
       { q: "Où sortir le soir à Aix-en-Provence ?", a: "Le Cours Mirabeau et la place des Cardeurs pour les terrasses, le 6MIC pour les concerts, le Grand Théâtre de Provence et le Pavillon Noir pour les spectacles, et les cinémas du centre-ville." },
       { q: "Où boire un verre à Aix-en-Provence ?", a: "Sur la place des Cardeurs, qui concentre de nombreux bars et restaurants, ou en terrasse sur le Cours Mirabeau." },
       { q: "Où voir un concert à Aix-en-Provence ?", a: "Au 6MIC, la salle de musiques actuelles d’Aix, et au Grand Théâtre de Provence pour les concerts classiques et les grands spectacles." },
-      { q: "Comment trouver des gens avec qui sortir à Aix ?", a: "Rejoins une activité régulière en journée, comme le social run gratuit de Nulll Club, puis prolonge avec les gens rencontrés. Le club organise aussi des soirées." }
+      { q: "Comment trouver des gens avec qui sortir à Aix ?", a: "Rejoins une activité régulière, comme le run club gratuit de Nulll Club un jeudi soir sur deux, puis prolonge avec les gens rencontrés. Le club organise aussi des soirées." }
     ],
     liens: ["sortie-a-aix-en-provence", "rencontrer-des-gens-a-aix-en-provence", "que-faire-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "evenements-running-aix",
@@ -694,11 +694,11 @@ export const GUIDES: Guide[] = [
     titre: "Événements running à Aix-en-Provence : l’agenda pour ne rien rater",
     seoTitle: "Événements running à Aix-en-Provence : l’agenda du club",
     description:
-      "L’agenda running à Aix-en-Provence : les social runs gratuits de Nulll Club un samedi sur deux, les rendez-vous du club et les courses auxquelles on participe.",
+      "L’agenda running à Aix-en-Provence : les runs gratuits de Nulll Club un jeudi sur deux, les rendez-vous du club et les courses auxquelles on participe.",
     resume:
       "Courir à Aix, ce n’est pas seulement attendre la prochaine course officielle. Toute l’année, des rendez-vous réguliers, gratuits et ouverts font vivre la ville. Voici comment suivre l’agenda et nous retrouver.",
     enBref: [
-      "Nulll Club organise un social run gratuit un samedi sur deux à Aix-en-Provence, rendez-vous 9h30, départ 10h.",
+      "Nulll Club organise un run gratuit un jeudi sur deux à Aix-en-Provence, rendez-vous 18h45, départ 19h.",
       "Chaque sortie est annoncée sur le site avec sa date, son heure, sa distance et son point de départ.",
       "Le club participe aussi à des courses, comme Les Bacchantes à Aix en novembre 2026.",
       "Le prochain rendez-vous hors run : le mardi 1er décembre à 19h, au Cutback."
@@ -711,12 +711,12 @@ export const GUIDES: Guide[] = [
     ],
     sections: [
       {
-        titre: "Le rendez-vous du samedi",
+        titre: "Le rendez-vous du jeudi soir",
         paragraphes: [
-          "Le cœur de l’agenda, c’est le **social run du samedi**. Un samedi sur deux, rendez-vous à **9h30**, départ à **10h**, pour 5 à 6 km à allure conversation. C’est gratuit et ouvert à tous les niveaux.",
-          "Le point de départ habituel est le parking du chemin de la Cible, près du lycée Émile Zola, mais certaines sorties partent d’ailleurs, comme le **parc de la Torse**. Vérifie toujours la date choisie sur la page [Sorties](/fr/runs)."
+          "Le cœur de l’agenda, c’est le **run du jeudi soir**. Un jeudi sur deux, rendez-vous à **18h45**, départ à **19h**, pour 5 km à allure conversation. C’est gratuit et ouvert à tous les niveaux.",
+          "Le tracé change à chaque sortie, et le point de départ avec lui : il est annoncé avec chaque date sur la page [Sorties](/fr/runs)."
         ],
-        citation: "Un rendez-vous fixe, un samedi sur deux : on le retient mieux qu’un calendrier qui change."
+        citation: "Un rendez-vous fixe, un jeudi sur deux : on le retient mieux qu’un calendrier qui change."
       },
       {
         titre: "Les courses où l’on se retrouve",
@@ -735,20 +735,20 @@ export const GUIDES: Guide[] = [
       {
         titre: "Comment suivre l’agenda",
         paragraphes: [
-          "Toutes les dates sont sur la page [Sorties](/fr/runs), où tu peux t’inscrire en un clic. Les nouvelles du club sont dans les [actus](/fr/actu), et les rappels de l’événement du samedi arrivent sur Strava, quand tu cliques sur « Je participe ».",
-          "Une question avant de venir ? Écris-nous depuis la page [Contact](/fr/contact). On répond avant ton premier samedi."
+          "Toutes les dates sont sur la page [Sorties](/fr/runs), où tu peux t’inscrire en un clic. Les nouvelles du club sont dans les [actus](/fr/actu), et les rappels de l’événement du jeudi arrivent sur Strava, quand tu cliques sur « Je participe ».",
+          "Une question avant de venir ? Écris-nous depuis la page [Contact](/fr/contact). On répond avant ton premier jeudi."
         ]
       }
     ],
     faq: [
-      { q: "Quand ont lieu les sorties running de Nulll Club ?", a: "Un samedi sur deux, avec un rendez-vous à 9h30 et un départ à 10h. Les dates exactes sont publiées sur la page Sorties." },
+      { q: "Quand ont lieu les sorties running de Nulll Club ?", a: "Un jeudi sur deux, avec un rendez-vous à 18h45 et un départ à 19h. Les dates exactes sont publiées sur la page Sorties." },
       { q: "Les sorties de Nulll Club sont-elles payantes ?", a: "Non, elles sont gratuites. Il suffit de créer un compte et de s’inscrire à la sortie." },
-      { q: "Où partent les sorties ?", a: "Le plus souvent du parking du chemin de la Cible, près du lycée Émile Zola, à Aix-en-Provence. Certaines sorties partent d’ailleurs, comme le parc de la Torse : le point de départ est indiqué pour chaque date." },
+      { q: "Où partent les sorties ?", a: "Le tracé change à chaque sortie, à Aix-en-Provence : le point de départ est indiqué pour chaque date sur la page Sorties." },
       { q: "Comment être prévenu des prochaines dates ?", a: "En consultant la page Sorties du site, en suivant les actus, et en rejoignant le club sur Strava et Instagram." }
     ],
     liens: ["run-club-aix-en-provence", "courir-a-aix-en-provence", "sortir-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "trail-aix-en-provence",
@@ -820,7 +820,7 @@ export const GUIDES: Guide[] = [
         titre: "Se préparer au trail depuis Aix",
         paragraphes: [
           "Le trail se prépare aussi en ville. Courir **régulièrement**, à allure tranquille, construit l’endurance dont tu auras besoin en montagne. Ajoute des côtes et des escaliers pour renforcer les jambes.",
-          "Un samedi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) court 5 à 6 km à allure conversation, souvent sur des chemins de terre comme au **parc de la Torse**. C’est une bonne base, et l’occasion de rencontrer d’autres coureurs qui aiment la nature.",
+          "Un jeudi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) court 5 km à allure conversation, sur un tracé différent à chaque fois. C’est une bonne base, et l’occasion de rencontrer d’autres coureurs qui aiment la nature.",
           "Pour connaître tous les terrains autour de la ville, lis aussi notre guide [Où courir à Aix-en-Provence](/fr/guide/ou-courir-a-aix-en-provence)."
         ]
       }
@@ -829,11 +829,11 @@ export const GUIDES: Guide[] = [
       { q: "Où faire du trail à Aix-en-Provence ?", a: "Les principaux spots sont le plateau de Bibémus pour débuter, les sentiers des barrages de Bimont et Zola pour le dénivelé, et la montagne Sainte-Victoire pour les sorties les plus exigeantes." },
       { q: "Peut-on courir sur la Sainte-Victoire en été ?", a: "Cela dépend du risque d’incendie. Du 1er juin au 30 septembre, l’accès aux massifs des Bouches-du-Rhône est réglementé : il faut consulter la carte publiée chaque jour par la préfecture." },
       { q: "Quel matériel pour débuter le trail ?", a: "Des chaussures de trail avec une bonne accroche, de l’eau, une couche coupe-vent et un téléphone chargé. Un sac ou une ceinture d’hydratation devient vite indispensable sur les sorties longues." },
-      { q: "Comment se préparer au trail quand on court en ville ?", a: "En courant régulièrement à allure tranquille pour l’endurance, et en ajoutant des côtes et des escaliers pour les jambes. Le social run de Nulll Club, un samedi sur deux, est une bonne base." }
+      { q: "Comment se préparer au trail quand on court en ville ?", a: "En courant régulièrement à allure tranquille pour l’endurance, et en ajoutant des côtes et des escaliers pour les jambes. Le run de Nulll Club, un jeudi sur deux, est une bonne base." }
     ],
     liens: ["ou-courir-a-aix-en-provence", "courir-quand-il-fait-chaud-a-aix", "sport-en-plein-air-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "courir-quand-il-fait-chaud-a-aix",
@@ -873,7 +873,7 @@ export const GUIDES: Guide[] = [
         paragraphes: [
           "En été, le meilleur moment pour courir, c’est **tôt le matin**. Avant 9h, la ville est encore fraîche, l’ombre est longue, et le sol n’a pas emmagasiné la chaleur de la journée.",
           "La **fin de journée**, après 19h, est l’autre bonne option, même si la chaleur accumulée met parfois du temps à retomber. Évite à tout prix le milieu de journée.",
-          "C’est aussi pour ça que les sorties collectives du **samedi matin** marchent bien à Aix : à 10h, il fait encore bon une bonne partie de l’année."
+          "C’est aussi pour ça que le run du club a lieu le **jeudi soir** : à 19h, la chaleur commence à retomber, et la plus grande partie de l’année il fait bon."
         ],
         citation: "En été à Aix, le meilleur chrono, c’est celui de ton réveil."
       },
@@ -905,7 +905,7 @@ export const GUIDES: Guide[] = [
         paragraphes: [
           "Quand le mistral souffle, commence ta sortie **face au vent** pour finir avec lui dans le dos, quand tu es fatigué. Une couche légère coupe-vent est utile en hiver, quand il rend l’air glacial.",
           "En été, il donne une fausse impression de fraîcheur : tu transpires sans t’en rendre compte. Bois donc autant, voire plus.",
-          "Courir en groupe aide aussi : on s’abrite derrière les autres, on se relaie, et les kilomètres passent plus vite. Un samedi sur deux, viens essayer avec [Nulll Club](/fr/run-club-aix-en-provence)."
+          "Courir en groupe aide aussi : on s’abrite derrière les autres, on se relaie, et les kilomètres passent plus vite. Un jeudi sur deux, viens essayer avec [Nulll Club](/fr/run-club-aix-en-provence)."
         ]
       }
     ],
@@ -917,7 +917,7 @@ export const GUIDES: Guide[] = [
     ],
     liens: ["courir-a-aix-en-provence", "trail-aix-en-provence", "ou-courir-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "sport-gratuit-aix-en-provence",
@@ -926,12 +926,12 @@ export const GUIDES: Guide[] = [
     titre: "Faire du sport gratuitement à Aix-en-Provence : les meilleures options (sans abonnement)",
     seoTitle: "Sport gratuit à Aix-en-Provence : nos meilleures idées",
     description:
-      "Faire du sport gratuitement à Aix-en-Provence : run club gratuit le samedi, parcs, randonnée à la Sainte-Victoire, sport en plein air. Sans abonnement ni salle.",
+      "Faire du sport gratuitement à Aix-en-Provence : run club gratuit le jeudi soir, parcs, randonnée à la Sainte-Victoire, sport en plein air. Sans abonnement ni salle.",
     resume:
       "Pas envie de payer une salle de sport ? Bonne nouvelle : à Aix, le soleil, les parcs et la montagne sont gratuits. On a rassemblé les meilleures façons de se bouger sans sortir la carte bleue, seul ou en groupe.",
     enBref: [
       "Le plus simple : la course à pied, gratuite et praticable partout dans Aix.",
-      "Nulll Club organise un run club gratuit un samedi sur deux, ouvert à tous les niveaux.",
+      "Nulll Club organise un run club gratuit un jeudi sur deux, ouvert à tous les niveaux.",
       "Les parcs Jourdan et de la Torse sont parfaits pour courir, marcher ou faire du renforcement.",
       "La randonnée autour de la Sainte-Victoire et des barrages de Bimont et Zola ne coûte rien."
     ],
@@ -953,13 +953,13 @@ export const GUIDES: Guide[] = [
         ]
       },
       {
-        titre: "Le run club gratuit du samedi",
+        titre: "Le run club gratuit du jeudi soir",
         paragraphes: [
-          "Un samedi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) organise un **social run gratuit** à Aix. Rendez-vous à **9h30**, départ à **10h**, pour 5 à 6 km à allure conversation.",
+          "Un jeudi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) organise un **run gratuit** à Aix. Rendez-vous à **18h45**, départ à **19h**, pour 5 km à allure conversation.",
           "Pas de cotisation, pas de licence : il suffit de **créer un compte gratuit** sur le site et de s’inscrire à la sortie. Tu reçois un QR code, et après chaque run, les photos t’attendent dans ton compte.",
           "C’est ouvert à tous les niveaux, et personne n’est laissé derrière. Tu peux venir seul : c’est justement pour ça qu’on court en groupe."
         ],
-        citation: "Pas d’abonnement, pas de licence, pas de prise de tête. Juste un rendez-vous, un samedi sur deux."
+        citation: "Pas d’abonnement, pas de licence, pas de prise de tête. Juste un rendez-vous, un jeudi sur deux."
       },
       {
         titre: "Courir seul, n’importe quand",
@@ -992,14 +992,14 @@ export const GUIDES: Guide[] = [
       }
     ],
     faq: [
-      { q: "Où faire du sport gratuitement à Aix-en-Provence ?", a: "Dans les parcs Jourdan et de la Torse pour courir ou se renforcer, en randonnée autour de la Sainte-Victoire, ou avec le run club gratuit de Nulll Club, un samedi sur deux." },
-      { q: "Existe-t-il un club de sport gratuit à Aix ?", a: "Oui. Nulll Club est un run club associatif gratuit : un social run un samedi sur deux, ouvert à tous les niveaux, sans cotisation ni licence." },
+      { q: "Où faire du sport gratuitement à Aix-en-Provence ?", a: "Dans les parcs Jourdan et de la Torse pour courir ou se renforcer, en randonnée autour de la Sainte-Victoire, ou avec le run club gratuit de Nulll Club, un jeudi sur deux." },
+      { q: "Existe-t-il un club de sport gratuit à Aix ?", a: "Oui. Nulll Club est un run club associatif gratuit : un run de 5 km un jeudi sur deux, ouvert à tous les niveaux, sans cotisation ni licence." },
       { q: "Comment faire du sport sans salle à Aix ?", a: "Course à pied, randonnée et renforcement au poids du corps dans les parcs. Le climat d’Aix permet de s’entraîner dehors presque toute l’année." },
       { q: "Faut-il une licence pour courir avec Nulll Club ?", a: "Non. Il suffit de créer un compte gratuit sur le site et de s’inscrire à la sortie choisie." }
     ],
     liens: ["run-club-aix-en-provence", "sport-en-plein-air-aix-en-provence", "commencer-la-course-a-pied"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "etudiant-a-aix-en-provence",
@@ -1014,7 +1014,7 @@ export const GUIDES: Guide[] = [
     enBref: [
       "Aix accueille notamment des facultés d’Aix-Marseille Université, Sciences Po Aix et des écoles comme Aix Ynov Campus.",
       "Le centre historique, ses places et ses terrasses sont le cœur de la vie étudiante.",
-      "Pour faire du sport sans payer, Nulll Club organise un run club gratuit un samedi sur deux.",
+      "Pour faire du sport sans payer, Nulll Club organise un run club gratuit un jeudi sur deux.",
       "Pour rencontrer du monde hors de ta promo, rejoins une activité régulière dès les premières semaines."
     ],
     image: { src: "/assets/guides/couvertures/etudiant-a-aix-en-provence.webp", alt: "Une coureuse tire la langue, bras dessus bras dessous avec un ami" },
@@ -1044,10 +1044,10 @@ export const GUIDES: Guide[] = [
         titre: "Faire du sport sans se ruiner",
         paragraphes: [
           "Le budget étudiant est souvent serré. Bonne nouvelle : à Aix, le sport peut être **gratuit**. Les parcs, les chemins et le climat font le travail.",
-          "Un samedi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) organise un **social run gratuit** : 5 à 6 km à allure conversation, puis un ravito où tout le monde reste discuter. Pas de cotisation, pas de licence, juste un compte gratuit à créer.",
+          "Un jeudi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) organise un **run gratuit** : 5 km à allure conversation, puis un ravito où tout le monde reste discuter. Pas de cotisation, pas de licence, juste un compte gratuit à créer.",
           "Et si tu n’as jamais couru, pas de panique : lis [Commencer la course à pied](/fr/guide/commencer-la-course-a-pied), puis viens essayer."
         ],
-        citation: "Le meilleur moyen de rencontrer des gens hors de ta promo ? Courir avec eux le samedi."
+        citation: "Le meilleur moyen de rencontrer des gens hors de ta promo ? Courir avec eux le jeudi soir."
       },
       {
         titre: "Sortir le soir",
@@ -1073,13 +1073,13 @@ export const GUIDES: Guide[] = [
     ],
     faq: [
       { q: "Aix-en-Provence est-elle une ville étudiante ?", a: "Oui. Elle accueille notamment des facultés d’Aix-Marseille Université, Sciences Po Aix et plusieurs écoles, dont Aix Ynov Campus." },
-      { q: "Comment faire du sport gratuitement quand on est étudiant à Aix ?", a: "En courant dans les parcs, en randonnant autour de la Sainte-Victoire, ou en rejoignant le run club gratuit de Nulll Club, un samedi sur deux." },
+      { q: "Comment faire du sport gratuitement quand on est étudiant à Aix ?", a: "En courant dans les parcs, en randonnant autour de la Sainte-Victoire, ou en rejoignant le run club gratuit de Nulll Club, un jeudi sur deux." },
       { q: "Où sortir quand on est étudiant à Aix ?", a: "Dans le centre historique, autour de la place des Cardeurs et du Cours Mirabeau, ainsi que dans les salles de concert, cinémas et théâtres de la ville." },
       { q: "Comment rencontrer des gens hors de sa promo à Aix ?", a: "Rejoins une activité régulière dès la rentrée, comme un run club, une association ou du bénévolat, et tiens-la plusieurs semaines." }
     ],
     liens: ["nouveau-a-aix-en-provence", "sortir-a-aix-en-provence", "sport-gratuit-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "activites-entre-amis-aix-en-provence",
@@ -1092,7 +1092,7 @@ export const GUIDES: Guide[] = [
     resume:
       "L’apéro, c’est bien. Mais à force, on finit toujours à la même terrasse avec les mêmes conversations. À Aix, il y a mieux à faire entre amis, et souvent pour pas cher. Voici douze idées pour vos prochains week-ends.",
     enBref: [
-      "Bouger ensemble : un social run gratuit avec Nulll Club, une randonnée à la Sainte-Victoire, un footing au parc.",
+      "Bouger ensemble : un run gratuit avec Nulll Club, une randonnée à la Sainte-Victoire, un footing au parc.",
       "Prendre l’air : un pique-nique au parc Jourdan, le Terrain des Peintres au coucher du soleil, une journée à la mer.",
       "Se cultiver : le musée Granet, l’Hôtel de Caumont, un spectacle au Pavillon Noir ou au Grand Théâtre de Provence.",
       "Le soir : un concert au 6MIC, un film en VO, une terrasse place des Cardeurs."
@@ -1108,7 +1108,7 @@ export const GUIDES: Guide[] = [
       {
         titre: "Bouger ensemble",
         paragraphes: [
-          "**1. Un social run.** Un samedi sur deux, venez courir avec [Nulll Club](/fr/run-club-aix-en-provence). C’est **gratuit**, 5 à 6 km à allure conversation, et il y a un ravito à l’arrivée. Parfait pour embarquer le pote qui « ne court jamais ».",
+          "**1. Un run club.** Un jeudi sur deux, venez courir avec [Nulll Club](/fr/run-club-aix-en-provence). C’est **gratuit**, 5 km à allure conversation, et il y a un ravito à l’arrivée. Parfait pour embarquer le pote qui « ne court jamais ».",
           "**2. Une randonnée à la Sainte-Victoire.** Le grand classique aixois, avec des sentiers pour tous les niveaux. Vérifiez l’accès aux massifs en été.",
           "**3. Un footing au parc.** Le parc Jourdan ou le parc de la Torse, en fin de journée, suivi d’un verre bien mérité."
         ],
@@ -1142,19 +1142,19 @@ export const GUIDES: Guide[] = [
         titre: "Et si vous ne connaissez pas encore assez de monde ?",
         paragraphes: [
           "Pas d’amis à Aix pour l’instant ? C’est le cas de beaucoup de nouveaux arrivants. La solution, c’est de commencer par une activité régulière où l’on rencontre du monde.",
-          "Chez nous, on se rencontre en courant le samedi, et on finit souvent par faire d’autres choses ensemble. Lis aussi [Rencontrer des gens à Aix-en-Provence](/fr/guide/rencontrer-des-gens-a-aix-en-provence)."
+          "Chez nous, on se rencontre en courant le jeudi soir, et on finit souvent par faire d’autres choses ensemble. Lis aussi [Rencontrer des gens à Aix-en-Provence](/fr/guide/rencontrer-des-gens-a-aix-en-provence)."
         ]
       }
     ],
     faq: [
-      { q: "Que faire entre amis à Aix-en-Provence ?", a: "Un social run gratuit avec Nulll Club, une randonnée à la Sainte-Victoire, un pique-nique au parc Jourdan, une expo au musée Granet, un concert au 6MIC ou une escapade à la mer." },
-      { q: "Quelle activité gratuite faire entre amis à Aix ?", a: "Le run club de Nulll Club, un samedi sur deux, un pique-nique au parc, une randonnée ou le Terrain des Peintres au coucher du soleil." },
+      { q: "Que faire entre amis à Aix-en-Provence ?", a: "Un run gratuit avec Nulll Club le jeudi soir, une randonnée à la Sainte-Victoire, un pique-nique au parc Jourdan, une expo au musée Granet, un concert au 6MIC ou une escapade à la mer." },
+      { q: "Quelle activité gratuite faire entre amis à Aix ?", a: "Le run club de Nulll Club, un jeudi sur deux, un pique-nique au parc, une randonnée ou le Terrain des Peintres au coucher du soleil." },
       { q: "Que faire entre amis à Aix quand il pleut ?", a: "Une exposition au musée Granet ou à l’Hôtel de Caumont, un film en VO dans un cinéma du centre, ou un spectacle." },
       { q: "Quelle activité sportive faire entre amis à Aix ?", a: "Courir ensemble avec Nulll Club, faire une randonnée autour de la Sainte-Victoire ou des barrages de Bimont et Zola." }
     ],
     liens: ["sortie-a-aix-en-provence", "sortir-a-aix-en-provence", "que-faire-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "reprendre-la-course-a-pied",
@@ -1170,7 +1170,7 @@ export const GUIDES: Guide[] = [
       "Après une longue pause, repars plus bas que ton ancien niveau : volume réduit, allure lente.",
       "Alterne marche et course les premières semaines, puis augmente progressivement.",
       "Ne monte pas le volume de plus de 10 % environ par semaine, et garde des jours de repos.",
-      "Un rendez-vous régulier en groupe, comme le social run de Nulll Club, aide à tenir dans la durée."
+      "Un rendez-vous régulier en groupe, comme le run de Nulll Club un jeudi sur deux, aide à tenir dans la durée."
     ],
     image: { src: "/assets/guides/couvertures/reprendre-la-course-a-pied.webp", alt: "Un coureur en gilet d’hydratation sourit dans le parc" },
     photos: [
@@ -1216,7 +1216,7 @@ export const GUIDES: Guide[] = [
         titre: "Retrouver la motivation",
         paragraphes: [
           "La reprise, c’est souvent plus une affaire de **tête** que de jambes. On se compare à avant, on se décourage. Le meilleur remède : un objectif simple et un rendez-vous fixe.",
-          "Un samedi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) court **5 à 6 km à allure conversation** à Aix-en-Provence. Personne n’est laissé derrière, et personne ne regarde ton chrono. C’est le cadre idéal pour reprendre en douceur.",
+          "Un jeudi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) court **5 km à allure conversation** à Aix-en-Provence. Personne n’est laissé derrière, et personne ne regarde ton chrono. C’est le cadre idéal pour reprendre en douceur.",
           "Et après la course, il y a le ravito. C’est souvent ce moment-là qui donne envie de revenir la fois suivante."
         ]
       },
@@ -1232,11 +1232,11 @@ export const GUIDES: Guide[] = [
       { q: "Comment reprendre la course à pied après plusieurs mois d’arrêt ?", a: "En repartant plus bas que ton ancien niveau : alterne marche et course, cours lentement, trois fois par semaine, puis augmente progressivement." },
       { q: "Combien de temps pour retrouver son niveau en course à pied ?", a: "Cela dépend de la durée de l’arrêt et de ton niveau d’avant. Le souffle revient vite, mais il faut souvent plusieurs semaines pour que les tendons et les articulations se réhabituent." },
       { q: "Faut-il voir un médecin avant de reprendre la course ?", a: "C’est recommandé après une blessure, une longue période d’inactivité ou en cas de problème de santé. Au moindre doute, demande l’avis d’un professionnel." },
-      { q: "Où reprendre la course à pied en groupe à Aix ?", a: "Avec Nulll Club, un samedi sur deux : 5 à 6 km à allure conversation, gratuit et ouvert à tous les niveaux." }
+      { q: "Où reprendre la course à pied en groupe à Aix ?", a: "Avec Nulll Club, un jeudi sur deux : 5 km à allure conversation, gratuit et ouvert à tous les niveaux." }
     ],
     liens: ["commencer-la-course-a-pied", "courir-en-groupe", "run-club-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "courir-en-groupe",
@@ -1252,13 +1252,13 @@ export const GUIDES: Guide[] = [
       "Courir en groupe aide à tenir : un rendez-vous fixe et des gens qui t’attendent rendent la régularité plus facile.",
       "Les kilomètres passent plus vite quand on discute, et l’effort paraît moins dur.",
       "Avant de rejoindre un groupe, vérifie l’allure annoncée, le lieu, l’horaire et le niveau attendu.",
-      "À Aix, Nulll Club court un samedi sur deux à allure conversation, gratuitement et sans laisser personne derrière."
+      "À Aix, Nulll Club court un jeudi sur deux à allure conversation, gratuitement et sans laisser personne derrière."
     ],
     image: { src: "/assets/guides/couvertures/courir-en-groupe.webp", alt: "Des coureurs du club partent au soleil sur un chemin de terre" },
     photos: [
       { src: "/assets/guides/060.webp", alt: "Des coureurs du club traversent la passerelle, en pleine sortie", largeur: 900, hauteur: 1600 },
       { src: "/assets/guides/015.webp", alt: "Des membres du club trottinent sur la pelouse du parc", largeur: 900, hauteur: 1600 },
-      { src: "/assets/actus/bienvenue/15.webp", alt: "Le peloton du samedi sur un chemin ombragé", largeur: 1067, hauteur: 1600 },
+      { src: "/assets/actus/bienvenue/15.webp", alt: "Le peloton du club sur un chemin ombragé", largeur: 1067, hauteur: 1600 },
       { src: "/assets/actus/quatrieme-run/08.webp", alt: "Le groupe se retrouve sur la pelouse après la course", largeur: 1600, hauteur: 900 }
     ],
     sections: [
@@ -1293,22 +1293,22 @@ export const GUIDES: Guide[] = [
         ]
       },
       {
-        titre: "Le groupe du samedi à Aix",
+        titre: "Le groupe du jeudi soir à Aix",
         paragraphes: [
-          "À Aix-en-Provence, [Nulll Club](/fr/run-club-aix-en-provence) a fait un choix clair : courir **ensemble**, pas les uns contre les autres. Un samedi sur deux, rendez-vous à **9h30**, départ à **10h**, pour 5 à 6 km à allure conversation.",
+          "À Aix-en-Provence, [Nulll Club](/fr/run-club-aix-en-provence) a fait un choix clair : courir **ensemble**, pas les uns contre les autres. Un jeudi sur deux, rendez-vous à **18h45**, départ à **19h**, pour 5 km à allure conversation.",
           "C’est **gratuit**, ouvert à tous les niveaux, et **personne n’est laissé derrière**. Pour venir, crée ton compte gratuit et inscris-toi à la sortie sur la page [Sorties](/fr/runs)."
         ]
       }
     ],
     faq: [
       { q: "Pourquoi courir en groupe ?", a: "Pour la régularité, grâce à un rendez-vous fixe, pour la motivation, et pour les rencontres. Les kilomètres passent aussi plus vite quand on discute." },
-      { q: "Comment trouver un groupe de course à pied à Aix-en-Provence ?", a: "Nulll Club organise un social run gratuit un samedi sur deux à Aix, ouvert à tous les niveaux. Vérifie toujours l’allure, le lieu et l’horaire d’un groupe avant d’y aller." },
+      { q: "Comment trouver un groupe de course à pied à Aix-en-Provence ?", a: "Nulll Club organise un run gratuit un jeudi sur deux à Aix, ouvert à tous les niveaux. Vérifie toujours l’allure, le lieu et l’horaire d’un groupe avant d’y aller." },
       { q: "Faut-il un bon niveau pour courir en groupe ?", a: "Pas forcément. Certains groupes, comme Nulll Club, courent à allure conversation et attendent tout le monde. D’autres sont orientés performance : renseigne-toi avant." },
       { q: "C’est quoi l’allure conversation ?", a: "C’est une allure assez lente pour pouvoir discuter en courant. C’est la meilleure pour construire son endurance et la plus agréable en groupe." }
     ],
     liens: ["run-club-aix-en-provence", "rencontrer-des-gens-a-aix-en-provence", "reprendre-la-course-a-pied"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "preparer-sa-premiere-course",
@@ -1374,7 +1374,7 @@ export const GUIDES: Guide[] = [
       {
         titre: "S’entraîner en groupe à Aix",
         paragraphes: [
-          "Préparer une course seul, c’est possible. Mais c’est bien plus facile avec des gens. Un samedi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) court 5 à 6 km à allure conversation à Aix : une parfaite sortie facile pour ta semaine.",
+          "Préparer une course seul, c’est possible. Mais c’est bien plus facile avec des gens. Un jeudi sur deux, [Nulll Club](/fr/run-club-aix-en-provence) court 5 km à allure conversation à Aix : une parfaite sortie facile pour ta semaine.",
           "Et qui sait, tu y trouveras peut-être des partenaires pour ta première course. Les dates sont sur la page [Sorties](/fr/runs)."
         ]
       }
@@ -1383,11 +1383,11 @@ export const GUIDES: Guide[] = [
       { q: "Combien de temps pour préparer un 5 km ?", a: "Si tu pars de zéro, environ 8 semaines pour courir 30 minutes d’affilée, soit à peu près la durée d’un 5 km à allure tranquille." },
       { q: "Faut-il un certificat médical pour courir une course en France ?", a: "Pour les courses hors stade, les non-licenciés doivent souvent avoir suivi le Parcours Prévention Santé (PPS), à faire en ligne. Vérifie toujours le règlement de la course." },
       { q: "Quelle est l’erreur la plus fréquente lors d’une première course ?", a: "Partir trop vite, porté par l’adrénaline du départ. Pars lentement et garde des forces pour la fin." },
-      { q: "Peut-on préparer sa première course en groupe à Aix ?", a: "Oui. Le social run gratuit de Nulll Club, un samedi sur deux, est une bonne sortie facile à intégrer à ta préparation." }
+      { q: "Peut-on préparer sa première course en groupe à Aix ?", a: "Oui. Le run gratuit de Nulll Club, un jeudi sur deux, est une bonne sortie facile à intégrer à ta préparation." }
     ],
     liens: ["commencer-la-course-a-pied", "courir-en-groupe", "evenements-running-aix"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "samedi-matin-a-aix-en-provence",
@@ -1396,16 +1396,16 @@ export const GUIDES: Guide[] = [
     titre: "Que faire le samedi matin à Aix-en-Provence ? Le programme parfait, de 8h à midi",
     seoTitle: "Que faire le samedi matin à Aix-en-Provence ?",
     description:
-      "Que faire le samedi matin à Aix-en-Provence : marchés, run club gratuit, café en terrasse, balade au centre ou à la Sainte-Victoire. Notre programme idéal.",
+      "Que faire le samedi matin à Aix-en-Provence : marchés, footing au parc, café en terrasse, balade au centre ou à la Sainte-Victoire. Notre programme idéal.",
     resume:
       "Le samedi matin, Aix est à son meilleur : les marchés s’installent, l’air est encore frais, et la ville s’éveille doucement. Voici notre programme idéal pour en profiter, de l’heure du croissant à celle de l’apéro.",
     enBref: [
       "Le samedi matin, les marchés du centre sont ouverts, dont le marché de producteurs de la place Richelme.",
-      "Un samedi sur deux, Nulll Club donne rendez-vous à 9h30 pour un social run gratuit, départ 10h.",
+      "Le samedi matin, les parcs Jourdan et de la Torse sont parfaits pour un footing. Pour courir en groupe, Nulll Club donne rendez-vous un jeudi soir sur deux.",
       "Après l’effort, le Cours Mirabeau et les places du centre attendent pour un café en terrasse.",
       "Pour les plus matinaux, une balade au Terrain des Peintres ou au pied de la Sainte-Victoire."
     ],
-    image: { src: "/assets/guides/couvertures/samedi-matin-a-aix-en-provence.webp", alt: "Le ravito du samedi matin, entouré de membres du club" },
+    image: { src: "/assets/guides/couvertures/samedi-matin-a-aix-en-provence.webp", alt: "Le ravito d’après-run, entouré de membres du club" },
     photos: [
       { src: "/assets/actus/bienvenue/03.webp", alt: "Le groupe rassemblé à l’ombre avant de partir", largeur: 1066, hauteur: 1600 },
       { src: "/assets/guides/069.webp", alt: "Le groupe s’éloigne en courant sur une allée du parc", largeur: 900, hauteur: 1600 },
@@ -1421,12 +1421,12 @@ export const GUIDES: Guide[] = [
         ]
       },
       {
-        titre: "9h30 : le social run",
+        titre: "9h30 : un footing au parc",
         paragraphes: [
-          "Un samedi sur deux, rejoins [Nulll Club](/fr/run-club-aix-en-provence) pour le **social run** : rendez-vous à **9h30**, départ à **10h**, au parking du chemin de la Cible, près du lycée Émile Zola, sauf si la sortie annonce un autre point de départ.",
-          "On court **5 à 6 km à allure conversation**, puis on reste pour le ravito. C’est **gratuit**, ouvert à tous les niveaux, et tu peux venir seul. Les dates sont sur la page [Sorties](/fr/runs)."
+          "Le samedi matin, les parcs **Jourdan** et **de la Torse** sont parfaits pour un footing tranquille, avant que la ville se remplisse. Nos boucles préférées sont dans [Où courir à Aix-en-Provence](/fr/guide/ou-courir-a-aix-en-provence).",
+          "Tu préfères courir en groupe ? Ce n’est pas le samedi : [Nulll Club](/fr/run-club-aix-en-provence) court **un jeudi sur deux**, rendez-vous à **18h45**, départ à **19h**, pour **5 km à allure conversation**. C’est **gratuit**, ouvert à tous les niveaux, et les dates sont sur la page [Sorties](/fr/runs)."
         ],
-        citation: "Le samedi matin à Aix : marché, run, terrasse. Dans cet ordre."
+        citation: "Le samedi matin à Aix : marché, footing, terrasse. Dans cet ordre."
       },
       {
         titre: "11h30 : la terrasse",
@@ -1443,22 +1443,22 @@ export const GUIDES: Guide[] = [
         ]
       },
       {
-        titre: "Les samedis sans run",
+        titre: "Et pour courir en groupe : le jeudi soir",
         paragraphes: [
-          "Le club court un samedi sur deux. Les autres samedis, profite-en pour courir seul dans les parcs, découvrir un musée ou partir en balade.",
+          "Le club ne court pas le samedi : on se retrouve un jeudi sur deux, à 18h45, sur un tracé différent à chaque fois. Le samedi, profite-en pour courir seul dans les parcs, découvrir un musée ou partir en balade.",
           "Toutes nos idées sont dans [Idée de sortie à Aix-en-Provence](/fr/guide/sortie-a-aix-en-provence) et [Que faire à Aix-en-Provence](/fr/guide/que-faire-a-aix-en-provence)."
         ]
       }
     ],
     faq: [
-      { q: "Que faire le samedi matin à Aix-en-Provence ?", a: "Le marché, un social run gratuit avec Nulll Club un samedi sur deux, puis un café en terrasse sur le Cours Mirabeau." },
+      { q: "Que faire le samedi matin à Aix-en-Provence ?", a: "Le marché, un footing dans les parcs Jourdan ou de la Torse, puis un café en terrasse sur le Cours Mirabeau." },
       { q: "Y a-t-il un marché le samedi à Aix-en-Provence ?", a: "Oui. Le marché de producteurs de la place Richelme a lieu tous les matins, et les grands marchés du centre se tiennent le mardi, le jeudi et le samedi matin." },
-      { q: "À quelle heure est le run club du samedi à Aix ?", a: "Nulll Club donne rendez-vous à 9h30 pour un départ à 10h, un samedi sur deux. Chaque sortie annonce son point de départ." },
-      { q: "Que faire le samedi matin à Aix quand on est nouveau ?", a: "Rejoindre le social run de Nulll Club : c’est gratuit, ouvert à tous, et pensé pour rencontrer du monde." }
+      { q: "Y a-t-il un run club le samedi à Aix ?", a: "Nulll Club ne court pas le samedi : le club donne rendez-vous un jeudi sur deux à 18h45, départ à 19h, pour 5 km à allure conversation. Chaque sortie annonce son point de départ." },
+      { q: "Que faire le samedi matin à Aix quand on est nouveau ?", a: "Faire le marché et courir au parc. Et pour rencontrer du monde, rejoindre le run club gratuit de Nulll Club, un jeudi soir sur deux." }
     ],
     liens: ["sortie-a-aix-en-provence", "run-club-aix-en-provence", "nouveau-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   },
   {
     slug: "sport-en-plein-air-aix-en-provence",
@@ -1474,7 +1474,7 @@ export const GUIDES: Guide[] = [
       "Les parcs Jourdan et de la Torse sont les deux spots de sport en plein air les plus pratiques du centre.",
       "Pour la nature : le plateau de Bibémus, les barrages de Bimont et Zola et la Sainte-Victoire.",
       "Le climat permet de faire du sport dehors presque toute l’année, en adaptant l’horaire l’été.",
-      "Pour bouger en groupe, Nulll Club organise un run club gratuit un samedi sur deux."
+      "Pour bouger en groupe, Nulll Club organise un run club gratuit un jeudi sur deux."
     ],
     image: { src: "/assets/guides/couvertures/sport-en-plein-air-aix-en-provence.webp", alt: "Des coureuses du club traversent la passerelle du parc" },
     photos: [
@@ -1497,7 +1497,7 @@ export const GUIDES: Guide[] = [
         titre: "La course à pied, le sport roi",
         paragraphes: [
           "Courir est le sport de plein air le plus simple : une paire de chaussures et c’est parti. En ville, le **parc Jourdan** et le **parc de la Torse** sont les spots les plus pratiques.",
-          "Pour courir en groupe, [Nulll Club](/fr/run-club-aix-en-provence) organise un social run **gratuit** un samedi sur deux : 5 à 6 km à allure conversation, puis ravito. Tous nos parcours préférés sont dans [Où courir à Aix-en-Provence](/fr/guide/ou-courir-a-aix-en-provence)."
+          "Pour courir en groupe, [Nulll Club](/fr/run-club-aix-en-provence) organise un run **gratuit** un jeudi sur deux : 5 km à allure conversation, puis ravito. Tous nos parcours préférés sont dans [Où courir à Aix-en-Provence](/fr/guide/ou-courir-a-aix-en-provence)."
         ]
       },
       {
@@ -1525,19 +1525,19 @@ export const GUIDES: Guide[] = [
         titre: "Bouger ensemble",
         paragraphes: [
           "Le sport en plein air est encore meilleur à plusieurs. On se motive, on se relaie, et on prolonge par un moment ensemble.",
-          "Un samedi sur deux, viens courir avec nous. C’est gratuit, ouvert à tous, et ça se passe dehors, évidemment. Les dates sont sur la page [Sorties](/fr/runs)."
+          "Un jeudi sur deux, viens courir avec nous. C’est gratuit, ouvert à tous, et ça se passe dehors, évidemment. Les dates sont sur la page [Sorties](/fr/runs)."
         ]
       }
     ],
     faq: [
       { q: "Où faire du sport en plein air à Aix-en-Provence ?", a: "Dans les parcs Jourdan et de la Torse pour la course et le renforcement, et autour de la Sainte-Victoire, du plateau de Bibémus et des barrages de Bimont et Zola pour la randonnée et le trail." },
       { q: "Peut-on faire du sport dehors toute l’année à Aix ?", a: "Oui, le climat méditerranéen le permet. L’été, il faut adapter les horaires à la chaleur, et l’hiver se protéger du mistral." },
-      { q: "Quel sport de plein air faire en groupe à Aix ?", a: "La course à pied avec Nulll Club, un samedi sur deux, gratuitement et à allure conversation, ou la randonnée entre amis." },
+      { q: "Quel sport de plein air faire en groupe à Aix ?", a: "La course à pied avec Nulll Club, un jeudi sur deux, gratuitement et à allure conversation, ou la randonnée entre amis." },
       { q: "Faut-il une autorisation pour aller dans les massifs l’été ?", a: "Du 1er juin au 30 septembre, l’accès aux massifs des Bouches-du-Rhône est réglementé selon le risque d’incendie : il faut consulter la carte publiée chaque jour par la préfecture." }
     ],
     liens: ["sport-gratuit-aix-en-provence", "trail-aix-en-provence", "ou-courir-a-aix-en-provence"],
     datePublication: "2026-11-19",
-    dateMiseAJour: "2026-11-19"
+    dateMiseAJour: "2026-12-16"
   }
 ];
 

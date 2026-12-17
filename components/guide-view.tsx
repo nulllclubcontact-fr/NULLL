@@ -105,8 +105,8 @@ export function GuideView({ guide, locale, prochaines }: { guide: Guide; locale:
           ) : null}
 
           <aside className="mx-auto mt-24 flex max-w-[1100px] flex-col items-center gap-5 rounded-[2px] bg-[#E8459E] px-6 py-14 text-center">
-            <p className="st st-yellow st-lg">On court samedi ?</p>
-            <p className="max-w-md text-lg font-bold text-white">Un samedi sur deux, gratuit, ouvert à tous. Choisis ta sortie et viens comme tu es.</p>
+            <p className="st st-yellow st-lg">On court jeudi ?</p>
+            <p className="max-w-md text-lg font-bold text-white">Un jeudi sur deux à 18h45, gratuit, ouvert à tous. Choisis ta sortie et viens comme tu es.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link className="hx-pill" href={getRoute(locale, "runs")}>
                 <span>Voir les sorties</span>

@@ -76,7 +76,7 @@ export default async function ActuArticlePage({ params }: PageProps) {
       <div className="home-journey">
         {/* ---------- OUVERTURE : rubrique, titre accrocheur, chapo ---------- */}
         <section className="hx-hero hx-hero-bas !min-h-[min(92svh,900px)]" aria-labelledby="article-titre">
-          <Image alt={actu.image.alt} className="object-cover" fill priority sizes="100vw" src={actu.image.src} />
+          <Image alt={actu.image.alt} className="object-cover" fill priority sizes="100vw" src={actu.image.src} style={actu.image.cadrage ? { objectPosition: actu.image.cadrage } : undefined} unoptimized={actu.image.originale} />
           <div className="hx-hero-shade" aria-hidden="true" />
           <div className="hx-hero-copy">
             <p className="st st-yellow">{actu.rubrique ?? "Actu"}</p>
@@ -183,9 +183,9 @@ export default async function ActuArticlePage({ params }: PageProps) {
             ) : null}
           </div>
 
-          {/* Fin d'article : l'appel du samedi, en grande etiquette rose. */}
+          {/* Fin d'article : l'appel du jeudi, en grande etiquette rose. */}
           <aside className="mx-auto mt-20 flex max-w-[1100px] flex-col items-center gap-5 rounded-[2px] bg-[#E8459E] px-6 py-14 text-center">
-            <p className="st st-yellow st-lg">On court samedi ?</p>
+            <p className="st st-yellow st-lg">On court jeudi ?</p>
             <p className="max-w-md text-lg font-bold text-white">Choisis ta sortie, reçois ton QR code, et viens comme tu es.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link className="hx-pill" href={getRoute(locale, "runs")}>

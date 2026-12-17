@@ -59,7 +59,7 @@ export function QrAnime() {
       </div>
       <p className="mt-4 flex items-center justify-between border-t-2 border-dashed border-[#141116]/25 pt-3 font-mono text-[11px] font-bold uppercase tracking-[.14em]">
         <span>Nulll Club</span>
-        <span>Social run · samedi</span>
+        <span>Social run · jeudi</span>
       </p>
     </div>
   );

@@ -44,7 +44,7 @@ export async function envoyerPhotosDisponibles(raceId: string): Promise<{ envoye
       to: [email],
       reply_to: REPONSE,
       subject: `Les photos du ${jour} sont là`,
-      text: [`Salut${prenom ? `, ${prenom}` : ""} !`, "", `Les photos de la sortie du ${jour} sont en ligne.`, `Télécharge-les ici : ${lien}`, "", "À samedi."].join("\n"),
+      text: [`Salut${prenom ? `, ${prenom}` : ""} !`, "", `Les photos de la sortie du ${jour} sont en ligne.`, `Télécharge-les ici : ${lien}`, "", "À jeudi."].join("\n"),
       html: rendreEmail({
         preheader: `Les photos de la sortie du ${jour} t’attendent.`,
         titre: "Les photos sont là.",

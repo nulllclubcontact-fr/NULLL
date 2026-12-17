@@ -64,7 +64,7 @@ export function CommunityPageView({ locale }: { locale: Locale }) {
                   src="/assets/photos/fondateurs.webp"
                 />
               </div>
-              <figcaption className="st st-yellow absolute -bottom-5 right-4 max-sm:bottom-auto max-sm:right-2 max-sm:top-4 max-sm:!text-[16px]" style={{ "--r": "3deg" } as React.CSSProperties}>Le club est parti de deux potes</figcaption>
+              <figcaption className="st st-yellow absolute -top-5 right-4 max-sm:right-2 max-sm:top-4 max-sm:!text-[16px]" style={{ "--r": "3deg" } as React.CSSProperties}>Le club est parti de deux potes</figcaption>
               {/* Romane, associee depuis octobre : sa photo chevauche le coin. */}
               <div className="absolute -bottom-14 -left-4 w-[36%] -rotate-[5deg] sm:-left-10">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-[2px] ring-4 ring-[#141116]">

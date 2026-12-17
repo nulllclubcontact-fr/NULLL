@@ -76,7 +76,7 @@ export async function construireMailQr({
 }) {
   const jour = formatJour(course.start_datetime);
   const heure = formatHeure(course.start_datetime);
-  const lieu = course.location || "Parking du chemin de la Cible, près du lycée Émile Zola";
+  const lieu = course.location || "Aix-en-Provence (lieu annoncé avec la sortie)";
   // Supabase rend le numeric en texte (« 5.00 ») : on le veut en « 5 km ».
   const km = Number(course.distance_km);
   const distance = km > 0 ? ` · ${km.toLocaleString("fr-FR")} km` : "";
